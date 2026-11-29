@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Good domestic politics vs bad state realpolitik",
-        "url": "https://www.lesswrong.com/posts/sQWvX3irLhuoSxpXu/good-domestic-politics-vs-bad-state-realpolitik"
+        "title": "Cold Takes",
+        "url": "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes"
       },
       {
-        "title": "Dear autonomous researcher: how to pick a good research project when many agents are picking at the same time",
-        "url": "https://www.lesswrong.com/posts/kfEBtKyTrj4cKuGjk/dear-autonomous-researcher-how-to-pick-a-good-research"
+        "title": "Preventing\u00a0warning shots isn\u2019t what\u2019s wrong with prosaic alignment",
+        "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic"
       },
       {
-        "title": "What Book to Read Next?",
-        "url": "https://www.lesswrong.com/posts/ECRc2Hzi7iFYXsiqo/what-book-to-read-next"
+        "title": "Tactical Retreats: A Mood Crash Guide",
+        "url": "https://www.lesswrong.com/posts/pBuoE8wkYZLN4t6NH/tactical-retreats-a-mood-crash-guide"
       },
       {
-        "title": "Who/What/Where/How of Compute Verification",
-        "url": "https://www.lesswrong.com/posts/isY2zw4fQSRLooMfL/who-what-where-how-of-compute-verification"
+        "title": "[Vitalik Buterin x-post] Contra Scott on SURA",
+        "url": "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
       },
       {
-        "title": "So, you want to study the unknown?",
-        "url": "https://www.lesswrong.com/posts/TCE6tmuYyhezydvZx/so-you-want-to-study-the-unknown"
+        "title": "Is Claude Really a Saboteur?",
+        "url": "https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur"
       },
       {
-        "title": "Stacking Buffs and Debuffs",
-        "url": "https://www.lesswrong.com/posts/HwaFv2pv9xLS4ABoC/stacking-buffs-and-debuffs"
+        "title": "the logit lens zoo",
+        "url": "https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo"
       },
       {
-        "title": "Spitting in the Face of Glaude",
-        "url": "https://www.lesswrong.com/posts/o39Gw6XWqtvFE32Yo/spitting-in-the-face-of-glaude"
+        "title": "Some unorthodox flexitarian tips that I cannot recommend to anyone",
+        "url": "https://www.lesswrong.com/posts/MvLeLDawXGwkeSafK/some-unorthodox-flexitarian-tips-that-i-cannot-recommend-to"
       },
       {
-        "title": "Help Peer: Good Teammates Can Be Fooled",
-        "url": "https://www.lesswrong.com/posts/5aBqg4BqrqyqJuggA/help-peer-good-teammates-can-be-fooled"
+        "title": "How should we split focus between aligning AI vs. slowing it down?",
+        "url": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it"
       },
       {
-        "title": "Thinking About LLMs in Terms of Cognitive Patterns",
-        "url": "https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns"
+        "title": "OpenAI Somewhat Embeds Good Evaluators",
+        "url": "https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"
       },
       {
-        "title": "Towards a Theory of Learnability via Debate",
-        "url": "https://www.lesswrong.com/posts/wdowLCxnsRg56cNqT/towards-a-theory-of-learnability-via-debate"
+        "title": "Compound Agents Agenda: What \"Self\" Do Agents Preserve and Improve?",
+        "url": "https://www.lesswrong.com/posts/WcSLssu8u5ZTcjuBB/compound-agents-agenda-what-self-do-agents-preserve-and"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "Context Scaling: A New Frontier of AI Scaling",
-        "url": "https://arxiv.org/abs/2611.33160"
-      },
-      {
-        "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-        "url": "https://arxiv.org/abs/2611.33161"
-      },
-      {
-        "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-        "url": "https://arxiv.org/abs/2611.33165"
-      },
-      {
-        "title": "General-Purpose Decision Models for AI Configuration Tuning",
-        "url": "https://arxiv.org/abs/2611.33190"
-      },
-      {
-        "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-        "url": "https://arxiv.org/abs/2611.33263"
-      },
-      {
-        "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-        "url": "https://arxiv.org/abs/2611.33303"
-      },
-      {
-        "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-        "url": "https://arxiv.org/abs/2611.33304"
-      },
-      {
-        "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-        "url": "https://arxiv.org/abs/2611.33322"
-      },
-      {
-        "title": "Confidence scores for gated automation of large language models",
-        "url": "https://arxiv.org/abs/2611.33394"
-      },
-      {
-        "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-        "url": "https://arxiv.org/abs/2611.33402"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
