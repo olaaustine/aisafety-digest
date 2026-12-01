@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Claude Sabotages Projects It Doesn\u2019t Like. What Now?",
-        "url": "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now"
+        "title": "Should we put SPIs in the model spec?",
+        "url": "https://www.lesswrong.com/posts/BkXQABddbZiPvF4r6/should-we-put-spis-in-the-model-spec"
       },
       {
-        "title": "Motivated reasoning can transfer through supervised distillation",
-        "url": "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"
+        "title": "Forecasting alpha is running out.",
+        "url": "https://www.lesswrong.com/posts/fkr2n2qGvmRwiqWfk/forecasting-alpha-is-running-out"
       },
       {
-        "title": "Opioid Withdrawal Is a Heartless Bitch",
-        "url": "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"
+        "title": "Recent work on AI workload verification & how it differs from Plan A",
+        "url": "https://www.lesswrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs"
       },
       {
-        "title": "Ethics of Mixed Martial Arts",
-        "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts"
+        "title": "Counterpart: A tractable vision for AI that strengthens human judgement",
+        "url": "https://www.lesswrong.com/posts/44uacSoML2WLfv3wh/counterpart-a-tractable-vision-for-ai-that-strengthens-human"
       },
       {
-        "title": "Notes from seeking advice for entering (technical) AI safety (research)",
-        "url": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety"
+        "title": "AI Alignment is Difficult",
+        "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
       },
       {
-        "title": "Announcing Winners From FRI\u2019s 2026 Imprecise Forecasting Tournament!",
-        "url": "https://www.lesswrong.com/posts/GC9iicCaByyjgruYK/announcing-winners-from-fri-s-2026-imprecise-forecasting"
+        "title": "AI and spoilers",
+        "url": "https://www.lesswrong.com/posts/Mr2FeCcaEzKfPdCTX/ai-and-spoilers"
       },
       {
-        "title": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
-        "url": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic"
+        "title": "The Christopher Alexander Criterion",
+        "url": "https://www.lesswrong.com/posts/6p4caACH4WQHqNDpG/the-christopher-alexander-criterion"
       },
       {
-        "title": "Montani semper liberi: Mountain peoples and traditions of liberty",
-        "url": "https://www.lesswrong.com/posts/pDuot8j4sQKWYvYYK/montani-semper-liberi-mountain-peoples-and-traditions-of"
+        "title": "Reduce RSI by preventing model outputs from reaching model inputs",
+        "url": "https://www.lesswrong.com/posts/GwyoEbNpPQpx7wFFT/reduce-rsi-by-preventing-model-outputs-from-reaching-model"
       },
       {
-        "title": "Monthly Roundup #48: November 2026",
-        "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026"
+        "title": "AI is a technology like wheat and horses",
+        "url": "https://www.lesswrong.com/posts/PzhhJsqT6agxxsByE/ai-is-a-technology-like-wheat-and-horses"
       },
       {
-        "title": "the great consensual cuckolding",
-        "url": "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"
+        "title": "Help review the French translation of Eliezer and Nate's book",
+        "url": "https://www.lesswrong.com/posts/Br8BbH7YAfto9smJc/help-review-the-french-translation-of-eliezer-and-nate-s"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "url": "https://arxiv.org/abs/2611.35062"
+      },
+      {
+        "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+        "url": "https://arxiv.org/abs/2611.35069"
+      },
+      {
+        "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+        "url": "https://arxiv.org/abs/2611.35150"
+      },
+      {
+        "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+        "url": "https://arxiv.org/abs/2611.35156"
+      },
+      {
+        "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+        "url": "https://arxiv.org/abs/2611.35158"
+      },
+      {
+        "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+        "url": "https://arxiv.org/abs/2611.35160"
+      },
+      {
+        "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+        "url": "https://arxiv.org/abs/2611.35183"
+      },
+      {
+        "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+        "url": "https://arxiv.org/abs/2611.35187"
+      },
+      {
+        "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+        "url": "https://arxiv.org/abs/2611.35233"
+      },
+      {
+        "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+        "url": "https://arxiv.org/abs/2611.35247"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
