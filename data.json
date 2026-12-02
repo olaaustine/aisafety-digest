@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Should we put SPIs in the model spec?",
-        "url": "https://www.lesswrong.com/posts/BkXQABddbZiPvF4r6/should-we-put-spis-in-the-model-spec"
+        "title": "A New \u201cGrammar of Ornament\u201d",
+        "url": "https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament"
       },
       {
-        "title": "Forecasting alpha is running out.",
-        "url": "https://www.lesswrong.com/posts/fkr2n2qGvmRwiqWfk/forecasting-alpha-is-running-out"
+        "title": "A 60-day waiting period would delay ASI by only 126 days",
+        "url": "https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days"
       },
       {
-        "title": "Recent work on AI workload verification & how it differs from Plan A",
-        "url": "https://www.lesswrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs"
+        "title": "If Time is Short, Align It Harder",
+        "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder"
       },
       {
-        "title": "Counterpart: A tractable vision for AI that strengthens human judgement",
-        "url": "https://www.lesswrong.com/posts/44uacSoML2WLfv3wh/counterpart-a-tractable-vision-for-ai-that-strengthens-human"
+        "title": "A closer look at the interview evidence in METR's AI R&D report",
+        "url": "https://www.lesswrong.com/posts/PdYyKPFYsZ3QJNnRm/a-closer-look-at-the-interview-evidence-in-metr-s-ai-r-and-d"
       },
       {
-        "title": "AI Alignment is Difficult",
-        "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
+        "title": "Post-Training isn't (Just) Persona Selection",
+        "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection"
       },
       {
-        "title": "AI and spoilers",
-        "url": "https://www.lesswrong.com/posts/Mr2FeCcaEzKfPdCTX/ai-and-spoilers"
+        "title": "The 2025 LessWrong Annual Review",
+        "url": "https://www.lesswrong.com/posts/rQBfzgSzpma5RoP5h/the-2025-lesswrong-annual-review-1"
       },
       {
-        "title": "The Christopher Alexander Criterion",
-        "url": "https://www.lesswrong.com/posts/6p4caACH4WQHqNDpG/the-christopher-alexander-criterion"
+        "title": "Can an agent learn from what it is not allowed to know?",
+        "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
       },
       {
-        "title": "Reduce RSI by preventing model outputs from reaching model inputs",
-        "url": "https://www.lesswrong.com/posts/GwyoEbNpPQpx7wFFT/reduce-rsi-by-preventing-model-outputs-from-reaching-model"
+        "title": "Final research agenda #4: \"Lean for philosophy\"",
+        "url": "https://www.lesswrong.com/posts/bMds2WPr9sk86nB58/final-research-agenda-4-lean-for-philosophy"
       },
       {
-        "title": "AI is a technology like wheat and horses",
-        "url": "https://www.lesswrong.com/posts/PzhhJsqT6agxxsByE/ai-is-a-technology-like-wheat-and-horses"
+        "title": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
+        "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that"
       },
       {
-        "title": "Help review the French translation of Eliezer and Nate's book",
-        "url": "https://www.lesswrong.com/posts/Br8BbH7YAfto9smJc/help-review-the-french-translation-of-eliezer-and-nate-s"
+        "title": "The learning theory-many body correspondence: Part 2",
+        "url": "https://www.lesswrong.com/posts/LSujcA9vq3MZjsn3C/the-learning-theory-many-body-correspondence-part-2"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-        "url": "https://arxiv.org/abs/2611.35062"
-      },
-      {
-        "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-        "url": "https://arxiv.org/abs/2611.35069"
-      },
-      {
-        "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-        "url": "https://arxiv.org/abs/2611.35150"
-      },
-      {
-        "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-        "url": "https://arxiv.org/abs/2611.35156"
-      },
-      {
-        "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-        "url": "https://arxiv.org/abs/2611.35158"
-      },
-      {
-        "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-        "url": "https://arxiv.org/abs/2611.35160"
-      },
-      {
-        "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-        "url": "https://arxiv.org/abs/2611.35183"
-      },
-      {
-        "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-        "url": "https://arxiv.org/abs/2611.35187"
-      },
-      {
-        "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-        "url": "https://arxiv.org/abs/2611.35233"
-      },
-      {
-        "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
-        "url": "https://arxiv.org/abs/2611.35247"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
