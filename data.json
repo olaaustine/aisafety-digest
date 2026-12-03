@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "A New \u201cGrammar of Ornament\u201d",
-        "url": "https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament"
+        "title": "Are monitorability evaluations a reliable measure of monitorability?",
+        "url": "https://www.lesswrong.com/posts/xxbtuAoqEKZELqcBG/are-monitorability-evaluations-a-reliable-measure-of"
       },
       {
-        "title": "A 60-day waiting period would delay ASI by only 126 days",
-        "url": "https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days"
+        "title": "Upcoming CFAR Workshop: March 23-27, SF Bay Area",
+        "url": "https://www.lesswrong.com/posts/S4EEPLHzPqrN2hwXD/upcoming-cfar-workshop-march-23-27-sf-bay-area"
       },
       {
-        "title": "If Time is Short, Align It Harder",
-        "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder"
+        "title": "Did AI synthesize novel viruses? \u2026Not really",
+        "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"
       },
       {
-        "title": "A closer look at the interview evidence in METR's AI R&D report",
-        "url": "https://www.lesswrong.com/posts/PdYyKPFYsZ3QJNnRm/a-closer-look-at-the-interview-evidence-in-metr-s-ai-r-and-d"
+        "title": "Dwarkesh on public model release",
+        "url": "https://www.lesswrong.com/posts/efWFXY6KghWeiKEY7/dwarkesh-on-public-model-release"
       },
       {
-        "title": "Post-Training isn't (Just) Persona Selection",
-        "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection"
+        "title": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+        "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a"
       },
       {
-        "title": "The 2025 LessWrong Annual Review",
-        "url": "https://www.lesswrong.com/posts/rQBfzgSzpma5RoP5h/the-2025-lesswrong-annual-review-1"
+        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+        "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
       },
       {
-        "title": "Can an agent learn from what it is not allowed to know?",
-        "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
+        "title": "Toward a science of RL dynamics",
+        "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
       },
       {
-        "title": "Final research agenda #4: \"Lean for philosophy\"",
-        "url": "https://www.lesswrong.com/posts/bMds2WPr9sk86nB58/final-research-agenda-4-lean-for-philosophy"
+        "title": "Aligned Model Checkpoints and How To Find Them",
+        "url": "https://www.lesswrong.com/posts/dfDb4hqdRD5vegpKm/aligned-model-checkpoints-and-how-to-find-them"
       },
       {
-        "title": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
-        "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that"
+        "title": "AI #197: Beware the Handover",
+        "url": "https://www.lesswrong.com/posts/aFnYtStpovKy7fnYf/ai-197-beware-the-handover"
       },
       {
-        "title": "The learning theory-many body correspondence: Part 2",
-        "url": "https://www.lesswrong.com/posts/LSujcA9vq3MZjsn3C/the-learning-theory-many-body-correspondence-part-2"
+        "title": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+        "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
       }
     ]
   },
@@ -49,6 +49,14 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+        "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+      },
+      {
+        "title": "Toward a science of RL dynamics",
+        "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+      },
       {
         "title": "I don\u2019t expect superposition in transformer MLP neurons",
         "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
@@ -80,14 +88,6 @@
       {
         "title": "Where is all the AI safety research uplift?",
         "url": "https://www.alignmentforum.org/posts/wPrpnfaNL5JP9i6KT/where-is-all-the-ai-safety-research-uplift"
-      },
-      {
-        "title": "Ajeya: AI is dramatically accelerating AI research right now",
-        "url": "https://www.alignmentforum.org/posts/8tL9f5HZxsTvn2LHp/ajeya-ai-is-dramatically-accelerating-ai-research-right-now"
-      },
-      {
-        "title": "Notes on Take-Off Speeds and RSI",
-        "url": "https://www.alignmentforum.org/posts/ft9hzw82v7FRDKmpn/notes-on-take-off-speeds-and-rsi"
       }
     ]
   },
@@ -123,6 +123,10 @@
         "url": "https://www.anthropic.com/news/news/s1-sec"
       },
       {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/news/joint-statement-post-quantum-cryptography"
+      },
+      {
         "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters\u2019 option to purchase additional shares, and closing of concurrent private placement",
         "url": "https://www.anthropic.com/news/news/ipo-close"
       },
@@ -145,10 +149,6 @@
       {
         "title": "Partnerships",
         "url": "https://www.anthropic.com/news/news/partnerships"
-      },
-      {
-        "title": "Donating Agent Skills to the Agentic AI Foundation",
-        "url": "https://www.anthropic.com/news/news/donating-agent-skills-to-the-agentic-ai-foundation"
       }
     ]
   }
