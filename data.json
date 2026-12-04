@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Are monitorability evaluations a reliable measure of monitorability?",
-        "url": "https://www.lesswrong.com/posts/xxbtuAoqEKZELqcBG/are-monitorability-evaluations-a-reliable-measure-of"
+        "title": "How our AI agents discovered something new about an asteroid",
+        "url": "https://www.lesswrong.com/posts/wnWnZNvdMWnJyNpQZ/how-our-ai-agents-discovered-something-new-about-an-asteroid"
       },
       {
-        "title": "Upcoming CFAR Workshop: March 23-27, SF Bay Area",
-        "url": "https://www.lesswrong.com/posts/S4EEPLHzPqrN2hwXD/upcoming-cfar-workshop-march-23-27-sf-bay-area"
+        "title": "[Project Idea] Modulating \"goal-directedness\" in LLMs",
+        "url": "https://www.lesswrong.com/posts/CWkCnPk6v6x2pMTbY/project-idea-modulating-goal-directedness-in-llms"
       },
       {
-        "title": "Did AI synthesize novel viruses? \u2026Not really",
-        "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"
+        "title": "Mechanizing metamathematics with modal logic",
+        "url": "https://www.lesswrong.com/posts/TGJZ3qkGnke3kTyBq/mechanizing-metamathematics-with-modal-logic"
       },
       {
-        "title": "Dwarkesh on public model release",
-        "url": "https://www.lesswrong.com/posts/efWFXY6KghWeiKEY7/dwarkesh-on-public-model-release"
+        "title": "Donald Knuth, Near The End",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
       },
       {
-        "title": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
-        "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a"
+        "title": "Moral Grandstanding As Pillar of Ethical Society",
+        "url": "https://www.lesswrong.com/posts/XF2BmgQDzjsrpWZrH/moral-grandstanding-as-pillar-of-ethical-society"
       },
       {
-        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-        "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+        "title": "A lower bound on human meaning?",
+        "url": "https://www.lesswrong.com/posts/2pvebivWiBitWgPRc/a-lower-bound-on-human-meaning"
       },
       {
-        "title": "Toward a science of RL dynamics",
-        "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+        "title": "AI companies should report misalignment incidents that inform us about how close we are to AI takeover",
+        "url": "https://www.lesswrong.com/posts/fa38KNcMx7nyrrpBB/ai-companies-should-report-misalignment-incidents-that"
       },
       {
-        "title": "Aligned Model Checkpoints and How To Find Them",
-        "url": "https://www.lesswrong.com/posts/dfDb4hqdRD5vegpKm/aligned-model-checkpoints-and-how-to-find-them"
+        "title": "Japan (Tokyo)",
+        "url": "https://www.lesswrong.com/posts/JKSD6H3viCQBKtzze/japan-tokyo"
       },
       {
-        "title": "AI #197: Beware the Handover",
-        "url": "https://www.lesswrong.com/posts/aFnYtStpovKy7fnYf/ai-197-beware-the-handover"
+        "title": "What Is a Feature?",
+        "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
       },
       {
-        "title": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
-        "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
+        "title": "A weekend of AI safety at Essex Woods",
+        "url": "https://www.lesswrong.com/posts/546g5GGv3PemZ9TKW/a-weekend-of-ai-safety-at-essex-woods"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+        "url": "https://arxiv.org/abs/2612.04372"
+      },
+      {
+        "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+        "url": "https://arxiv.org/abs/2612.04420"
+      },
+      {
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "url": "https://arxiv.org/abs/2612.04441"
+      },
+      {
+        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "url": "https://arxiv.org/abs/2612.04464"
+      },
+      {
+        "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+        "url": "https://arxiv.org/abs/2612.04470"
+      },
+      {
+        "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+        "url": "https://arxiv.org/abs/2612.04538"
+      },
+      {
+        "title": "Intelligence as a Resource",
+        "url": "https://arxiv.org/abs/2612.04545"
+      },
+      {
+        "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+        "url": "https://arxiv.org/abs/2612.04571"
+      },
+      {
+        "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+        "url": "https://arxiv.org/abs/2612.04583"
+      },
+      {
+        "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+        "url": "https://arxiv.org/abs/2612.04590"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
