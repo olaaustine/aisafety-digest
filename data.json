@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "How our AI agents discovered something new about an asteroid",
-        "url": "https://www.lesswrong.com/posts/wnWnZNvdMWnJyNpQZ/how-our-ai-agents-discovered-something-new-about-an-asteroid"
+        "title": "Current AIs beat you on benchmarks",
+        "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
       },
       {
-        "title": "[Project Idea] Modulating \"goal-directedness\" in LLMs",
-        "url": "https://www.lesswrong.com/posts/CWkCnPk6v6x2pMTbY/project-idea-modulating-goal-directedness-in-llms"
+        "title": "\"[Drummer] hears [band] for the first time\" is Great Entertainment",
+        "url": "https://www.lesswrong.com/posts/pLhrbJ6FYsJmoxRmq/drummer-hears-band-for-the-first-time-is-great-entertainment"
       },
       {
-        "title": "Mechanizing metamathematics with modal logic",
-        "url": "https://www.lesswrong.com/posts/TGJZ3qkGnke3kTyBq/mechanizing-metamathematics-with-modal-logic"
+        "title": "7 possible labels to replace \"Doomer\"",
+        "url": "https://www.lesswrong.com/posts/hCs3LvHjSYuKWpcKa/7-possible-labels-to-replace-doomer"
       },
       {
-        "title": "Donald Knuth, Near The End",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        "title": "Alignment might be hard for us and easy for them",
+        "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
       },
       {
-        "title": "Moral Grandstanding As Pillar of Ethical Society",
-        "url": "https://www.lesswrong.com/posts/XF2BmgQDzjsrpWZrH/moral-grandstanding-as-pillar-of-ethical-society"
+        "title": "Importing my Old Mail",
+        "url": "https://www.lesswrong.com/posts/B8gTXsBdh9Dh79qGQ/importing-my-old-mail"
       },
       {
-        "title": "A lower bound on human meaning?",
-        "url": "https://www.lesswrong.com/posts/2pvebivWiBitWgPRc/a-lower-bound-on-human-meaning"
+        "title": "LLMs don\u2019t know who they are",
+        "url": "https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are"
       },
       {
-        "title": "AI companies should report misalignment incidents that inform us about how close we are to AI takeover",
-        "url": "https://www.lesswrong.com/posts/fa38KNcMx7nyrrpBB/ai-companies-should-report-misalignment-incidents-that"
+        "title": "Contra Alexander Wales on Humanoid Robots",
+        "url": "https://www.lesswrong.com/posts/Rzwih2K7yqmoEr9XC/contra-alexander-wales-on-humanoid-robots"
       },
       {
-        "title": "Japan (Tokyo)",
-        "url": "https://www.lesswrong.com/posts/JKSD6H3viCQBKtzze/japan-tokyo"
+        "title": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
+        "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer"
       },
       {
-        "title": "What Is a Feature?",
-        "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
+        "title": "Coherence of AI motivations",
+        "url": "https://www.lesswrong.com/posts/w6ibJ8aCqQzN7xMGH/coherence-of-ai-motivations"
       },
       {
-        "title": "A weekend of AI safety at Essex Woods",
-        "url": "https://www.lesswrong.com/posts/546g5GGv3PemZ9TKW/a-weekend-of-ai-safety-at-essex-woods"
+        "title": "TK: a writing hack for creative microblocks",
+        "url": "https://www.lesswrong.com/posts/KGNbmBaqENKB6izar/tk-a-writing-hack-for-creative-microblocks"
       }
     ]
   },
@@ -49,6 +49,10 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "My AGI safety research: 2026 review, \u201927 plans",
+        "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
+      },
       {
         "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
         "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
@@ -84,10 +88,6 @@
       {
         "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
         "url": "https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
-      },
-      {
-        "title": "Where is all the AI safety research uplift?",
-        "url": "https://www.alignmentforum.org/posts/wPrpnfaNL5JP9i6KT/where-is-all-the-ai-safety-research-uplift"
       }
     ]
   },
