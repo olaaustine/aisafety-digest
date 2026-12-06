@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Current AIs beat you on benchmarks",
-        "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
+        "title": "Why I'm Scared About AI",
+        "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
       },
       {
-        "title": "\"[Drummer] hears [band] for the first time\" is Great Entertainment",
-        "url": "https://www.lesswrong.com/posts/pLhrbJ6FYsJmoxRmq/drummer-hears-band-for-the-first-time-is-great-entertainment"
+        "title": "I Went to a Shrimp Welfare Protest",
+        "url": "https://www.lesswrong.com/posts/HkHjeARhiukjP7B9k/i-went-to-a-shrimp-welfare-protest"
       },
       {
-        "title": "7 possible labels to replace \"Doomer\"",
-        "url": "https://www.lesswrong.com/posts/hCs3LvHjSYuKWpcKa/7-possible-labels-to-replace-doomer"
+        "title": "Ban RSI Rally at the California State Capitol",
+        "url": "https://www.lesswrong.com/events/MArDZBgLF5LWAqkP8/ban-rsi-rally-at-the-california-state-capitol-1"
       },
       {
-        "title": "Alignment might be hard for us and easy for them",
-        "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
+        "title": "Social Security Between Humanity and Misaligned ASI can (Kinda) Work",
+        "url": "https://www.lesswrong.com/posts/mPFHKz3QB9DFK2qWv/social-security-between-humanity-and-misaligned-asi-can"
       },
       {
-        "title": "Importing my Old Mail",
-        "url": "https://www.lesswrong.com/posts/B8gTXsBdh9Dh79qGQ/importing-my-old-mail"
+        "title": "AI Makes Breakthroughs in Cryptography",
+        "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography"
       },
       {
-        "title": "LLMs don\u2019t know who they are",
-        "url": "https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are"
+        "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+        "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
       },
       {
-        "title": "Contra Alexander Wales on Humanoid Robots",
-        "url": "https://www.lesswrong.com/posts/Rzwih2K7yqmoEr9XC/contra-alexander-wales-on-humanoid-robots"
+        "title": "How arbitrary are clusters of political thought?",
+        "url": "https://www.lesswrong.com/posts/eFmp2xoPRywuwxLMz/how-arbitrary-are-clusters-of-political-thought"
       },
       {
-        "title": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
-        "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer"
+        "title": "A semi-EA case for optimizing introductory ESL resources",
+        "url": "https://www.lesswrong.com/posts/ipCkFxRXiscQ4unTb/a-semi-ea-case-for-optimizing-introductory-esl-resources"
       },
       {
-        "title": "Coherence of AI motivations",
-        "url": "https://www.lesswrong.com/posts/w6ibJ8aCqQzN7xMGH/coherence-of-ai-motivations"
+        "title": "Unbraided (&Can you intuit 4d space better than Astra?)",
+        "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
       },
       {
-        "title": "TK: a writing hack for creative microblocks",
-        "url": "https://www.lesswrong.com/posts/KGNbmBaqENKB6izar/tk-a-writing-hack-for-creative-microblocks"
+        "title": "Modal logic as a decision procedure for the PA provability predicate",
+        "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-        "url": "https://arxiv.org/abs/2612.04372"
-      },
-      {
-        "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-        "url": "https://arxiv.org/abs/2612.04420"
-      },
-      {
-        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-        "url": "https://arxiv.org/abs/2612.04441"
-      },
-      {
-        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-        "url": "https://arxiv.org/abs/2612.04464"
-      },
-      {
-        "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-        "url": "https://arxiv.org/abs/2612.04470"
-      },
-      {
-        "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-        "url": "https://arxiv.org/abs/2612.04538"
-      },
-      {
-        "title": "Intelligence as a Resource",
-        "url": "https://arxiv.org/abs/2612.04545"
-      },
-      {
-        "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
-        "url": "https://arxiv.org/abs/2612.04571"
-      },
-      {
-        "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
-        "url": "https://arxiv.org/abs/2612.04583"
-      },
-      {
-        "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
-        "url": "https://arxiv.org/abs/2612.04590"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
@@ -162,6 +121,10 @@
       {
         "title": "Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
         "url": "https://www.anthropic.com/news/news/s1-sec"
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
       },
       {
         "title": "Joint statement on transition to post-quantum cryptography",
@@ -186,10 +149,6 @@
       {
         "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
         "url": "https://www.anthropic.com/news/news/expanding-partnership-gsa"
-      },
-      {
-        "title": "Partnerships",
-        "url": "https://www.anthropic.com/news/news/partnerships"
       }
     ]
   }
