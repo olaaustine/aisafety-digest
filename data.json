@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Why I'm Scared About AI",
-        "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
+        "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
       },
       {
-        "title": "I Went to a Shrimp Welfare Protest",
-        "url": "https://www.lesswrong.com/posts/HkHjeARhiukjP7B9k/i-went-to-a-shrimp-welfare-protest"
+        "title": "Why do models behave worse when tested?",
+        "url": "https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested"
       },
       {
-        "title": "Ban RSI Rally at the California State Capitol",
-        "url": "https://www.lesswrong.com/events/MArDZBgLF5LWAqkP8/ban-rsi-rally-at-the-california-state-capitol-1"
+        "title": "Social Skills Have a Fat Right Tail",
+        "url": "https://www.lesswrong.com/posts/gvtF2gGabmDgQ9spm/social-skills-have-a-fat-right-tail"
       },
       {
-        "title": "Social Security Between Humanity and Misaligned ASI can (Kinda) Work",
-        "url": "https://www.lesswrong.com/posts/mPFHKz3QB9DFK2qWv/social-security-between-humanity-and-misaligned-asi-can"
+        "title": "The frontier labs are about to hand superintelligence to China",
+        "url": "https://www.lesswrong.com/posts/ttBbm4fCRYvGJ39Gr/the-frontier-labs-are-about-to-hand-superintelligence-to"
       },
       {
-        "title": "AI Makes Breakthroughs in Cryptography",
-        "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography"
+        "title": "Massachusetts might become the first US state to require independent AI evals",
+        "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
       },
       {
-        "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
-        "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
+        "title": "Seattle Solstice",
+        "url": "https://www.lesswrong.com/events/qSPqtDfE6bgNZSDnY/seattle-solstice"
       },
       {
-        "title": "How arbitrary are clusters of political thought?",
-        "url": "https://www.lesswrong.com/posts/eFmp2xoPRywuwxLMz/how-arbitrary-are-clusters-of-political-thought"
+        "title": "[Linkpost] The NSA's secret scramble to slow down AI",
+        "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai"
       },
       {
-        "title": "A semi-EA case for optimizing introductory ESL resources",
-        "url": "https://www.lesswrong.com/posts/ipCkFxRXiscQ4unTb/a-semi-ea-case-for-optimizing-introductory-esl-resources"
+        "title": "Congress Roasts Jensen Huang",
+        "url": "https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang"
       },
       {
-        "title": "Unbraided (&Can you intuit 4d space better than Astra?)",
-        "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
+        "title": "Protecting Beliefs vs Pursuing Goals",
+        "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals"
       },
       {
-        "title": "Modal logic as a decision procedure for the PA provability predicate",
-        "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
+        "title": "How Microsoft Got Me Into Linux",
+        "url": "https://www.lesswrong.com/posts/dwFGkN68ruDiJphhT/how-microsoft-got-me-into-linux"
       }
     ]
   },
@@ -115,15 +115,7 @@
         "url": "https://www.anthropic.com/news/news/announcements"
       },
       {
-        "title": "Investing in the public benefitWe\u2019re committing a portion of Anthropic\u2019s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-        "url": "https://www.anthropic.com/news/news/public-benefit-fund"
-      },
-      {
-        "title": "Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
-        "url": "https://www.anthropic.com/news/news/s1-sec"
-      },
-      {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
         "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
       },
       {
@@ -149,6 +141,14 @@
       {
         "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
         "url": "https://www.anthropic.com/news/news/expanding-partnership-gsa"
+      },
+      {
+        "title": "Partnerships",
+        "url": "https://www.anthropic.com/news/news/partnerships"
+      },
+      {
+        "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+        "url": "https://www.anthropic.com/news/news/s1-sec"
       }
     ]
   }
