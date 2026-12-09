@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "A Meditation on Wholesomeness",
-        "url": "https://www.lesswrong.com/posts/peDTK3DX9ZNkv5HLv/a-meditation-on-wholesomeness"
+        "title": "Can I Share My Extracted Soundfont?",
+        "url": "https://www.lesswrong.com/posts/fNze2GAungQEMaaB7/can-i-share-my-extracted-soundfont"
       },
       {
-        "title": "A Strategy for the Checker Problem in Physical AI",
-        "url": "https://www.lesswrong.com/posts/s6fnPCPmswGFwHDEj/a-strategy-for-the-checker-problem-in-physical-ai-1"
+        "title": "You are gifted a horse.",
+        "url": "https://www.lesswrong.com/posts/oTFGsaaBnSEdQpeXS/you-are-gifted-a-horse"
       },
       {
-        "title": "The Missing Feedback Loop in AI Safety Research",
-        "url": "https://www.lesswrong.com/posts/j7FBW5aQ6mbpYat24/the-missing-feedback-loop-in-ai-safety-research"
+        "title": "Pacing will look great in most worlds",
+        "url": "https://www.lesswrong.com/posts/3itc5JGXmkdMs9sBZ/pacing-will-look-great-in-most-worlds"
       },
       {
-        "title": "The Need for Cheating Model Organisms Beyond Coding",
-        "url": "https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1"
+        "title": "Massive Multiscale Simulation: Running Humans On Your Laptop",
+        "url": "https://www.lesswrong.com/posts/y9ze2fgxeJtkhmWEC/massive-multiscale-simulation-running-humans-on-your-laptop"
       },
       {
-        "title": "Dr. Whitehat or: How I Stopped Worrying and Learned to Love Recursive Self-Improvement",
-        "url": "https://www.lesswrong.com/posts/Q2xnjnc7EFzJLNkfb/dr-whitehat-or-how-i-stopped-worrying-and-learned-to-love"
+        "title": "Expert forecasters estimate a 19% chance of deliberate pacing delaying TED-AI by a year or more",
+        "url": "https://www.lesswrong.com/posts/LdmoQrReSzGHqNwLc/expert-forecasters-estimate-a-19-chance-of-deliberate-pacing"
       },
       {
-        "title": "China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)",
-        "url": "https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1"
+        "title": "RTFB: California Bills AB 1 and SB 27",
+        "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
       },
       {
-        "title": "No, the weather gauge was not a tactical disadvantage in Napoleonic sea battles",
-        "url": "https://www.lesswrong.com/posts/eiQRYjmiXRgnrXvgy/no-the-weather-gauge-was-not-a-tactical-disadvantage-in"
+        "title": "Should AI research be top secret? (I think it's probably a bad policy)",
+        "url": "https://www.lesswrong.com/posts/gAnhqd9CwqBhGaCbe/should-ai-research-be-top-secret-i-think-it-s-probably-a-bad"
       },
       {
-        "title": "Is Anthropic on the Precipice?",
-        "url": "https://www.lesswrong.com/posts/GnzoFjx6bxygjPxoH/is-anthropic-on-the-precipice"
+        "title": "The Subtle Art of Just Doing The Damn Thing",
+        "url": "https://www.lesswrong.com/posts/ZiertLYRGzyhgCPcX/the-subtle-art-of-just-doing-the-damn-thing"
       },
       {
-        "title": "What's in it for me?",
-        "url": "https://www.lesswrong.com/posts/JoQiresvxr8HYeetY/what-s-in-it-for-me"
+        "title": "Fundamentals - #1",
+        "url": "https://www.lesswrong.com/posts/XQzxRBAybFKAqBmoi/fundamentals-1"
       },
       {
-        "title": "Sky Above Sky",
-        "url": "https://www.lesswrong.com/posts/XjNCWDeQEwDTaWxk2/sky-above-sky"
+        "title": "I Want to Become Stronger (In Practice)",
+        "url": "https://www.lesswrong.com/posts/xtdn9RCX8X3wQAwxR/i-want-to-become-stronger-in-practice"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "url": "https://arxiv.org/abs/2612.11759"
+      },
+      {
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "url": "https://arxiv.org/abs/2612.11765"
+      },
+      {
+        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+        "url": "https://arxiv.org/abs/2612.11766"
+      },
+      {
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "url": "https://arxiv.org/abs/2612.11771"
+      },
+      {
+        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "url": "https://arxiv.org/abs/2612.11820"
+      },
+      {
+        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+        "url": "https://arxiv.org/abs/2612.11826"
+      },
+      {
+        "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+        "url": "https://arxiv.org/abs/2612.11856"
+      },
+      {
+        "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+        "url": "https://arxiv.org/abs/2612.11870"
+      },
+      {
+        "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+        "url": "https://arxiv.org/abs/2508.19308"
+      },
+      {
+        "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+        "url": "https://arxiv.org/abs/2612.02142"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
