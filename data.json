@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Can I Share My Extracted Soundfont?",
-        "url": "https://www.lesswrong.com/posts/fNze2GAungQEMaaB7/can-i-share-my-extracted-soundfont"
+        "title": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+        "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
       },
       {
-        "title": "You are gifted a horse.",
-        "url": "https://www.lesswrong.com/posts/oTFGsaaBnSEdQpeXS/you-are-gifted-a-horse"
+        "title": "You Should Start a PauseAI Chapter (Or Join the Nearest One)",
+        "url": "https://www.lesswrong.com/posts/fxGkkPsd3BqNKnyyq/you-should-start-a-pauseai-chapter-or-join-the-nearest-one"
       },
       {
-        "title": "Pacing will look great in most worlds",
-        "url": "https://www.lesswrong.com/posts/3itc5JGXmkdMs9sBZ/pacing-will-look-great-in-most-worlds"
+        "title": "Training Humans with AI Can Change Workforce Personality",
+        "url": "https://www.lesswrong.com/posts/riYQc8yfdPWs2ibeb/training-humans-with-ai-can-change-workforce-personality"
       },
       {
-        "title": "Massive Multiscale Simulation: Running Humans On Your Laptop",
-        "url": "https://www.lesswrong.com/posts/y9ze2fgxeJtkhmWEC/massive-multiscale-simulation-running-humans-on-your-laptop"
+        "title": "The Importance of End-of-Life Welfare",
+        "url": "https://www.lesswrong.com/posts/mkSpRDtwTG6bbHi4Z/the-importance-of-end-of-life-welfare"
       },
       {
-        "title": "Expert forecasters estimate a 19% chance of deliberate pacing delaying TED-AI by a year or more",
-        "url": "https://www.lesswrong.com/posts/LdmoQrReSzGHqNwLc/expert-forecasters-estimate-a-19-chance-of-deliberate-pacing"
+        "title": "The Stop AI Now (SAIN) Plan",
+        "url": "https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
       },
       {
-        "title": "RTFB: California Bills AB 1 and SB 27",
-        "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+        "title": "Adverbs Preceding \"Verifiable Tasks\"",
+        "url": "https://www.lesswrong.com/posts/mqxSvsJ985Lz5k5hM/adverbs-preceding-verifiable-tasks"
       },
       {
-        "title": "Should AI research be top secret? (I think it's probably a bad policy)",
-        "url": "https://www.lesswrong.com/posts/gAnhqd9CwqBhGaCbe/should-ai-research-be-top-secret-i-think-it-s-probably-a-bad"
+        "title": "Which Stop To Transfer At?",
+        "url": "https://www.lesswrong.com/posts/yMChLFx7xgzAA4vxi/which-stop-to-transfer-at"
       },
       {
-        "title": "The Subtle Art of Just Doing The Damn Thing",
-        "url": "https://www.lesswrong.com/posts/ZiertLYRGzyhgCPcX/the-subtle-art-of-just-doing-the-damn-thing"
+        "title": "SAT Debate and Game Information",
+        "url": "https://www.lesswrong.com/posts/PtAHzCjQAnLwsvhbv/sat-debate-and-game-information"
       },
       {
-        "title": "Fundamentals - #1",
-        "url": "https://www.lesswrong.com/posts/XQzxRBAybFKAqBmoi/fundamentals-1"
+        "title": "Hand over what, exactly?",
+        "url": "https://www.lesswrong.com/posts/Z3EcXKTrvAA5LiNTv/hand-over-what-exactly"
       },
       {
-        "title": "I Want to Become Stronger (In Practice)",
-        "url": "https://www.lesswrong.com/posts/xtdn9RCX8X3wQAwxR/i-want-to-become-stronger-in-practice"
+        "title": "Please don't filter pretraining data",
+        "url": "https://www.lesswrong.com/posts/eNWs5hTbCLHLrnGwK/please-don-t-filter-pretraining-data"
       }
     ]
   },
@@ -49,6 +49,10 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "The Stop AI Now (SAIN) Plan",
+        "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+      },
       {
         "title": "My AGI safety research: 2026 review, \u201927 plans",
         "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
@@ -84,10 +88,6 @@
       {
         "title": "Delaying Internal Deployments Until After X Days of Safety Testing",
         "url": "https://www.alignmentforum.org/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety"
-      },
-      {
-        "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-        "url": "https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-        "url": "https://arxiv.org/abs/2612.11759"
-      },
-      {
-        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-        "url": "https://arxiv.org/abs/2612.11765"
-      },
-      {
-        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-        "url": "https://arxiv.org/abs/2612.11766"
-      },
-      {
-        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-        "url": "https://arxiv.org/abs/2612.11771"
-      },
-      {
-        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-        "url": "https://arxiv.org/abs/2612.11820"
-      },
-      {
-        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-        "url": "https://arxiv.org/abs/2612.11826"
-      },
-      {
-        "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-        "url": "https://arxiv.org/abs/2612.11856"
-      },
-      {
-        "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-        "url": "https://arxiv.org/abs/2612.11870"
-      },
-      {
-        "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
-        "url": "https://arxiv.org/abs/2508.19308"
-      },
-      {
-        "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
-        "url": "https://arxiv.org/abs/2612.02142"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
