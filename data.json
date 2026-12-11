@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
-        "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+        "title": "Advisory on the transition to post-quantum acid trips",
+        "url": "https://www.lesswrong.com/posts/8GR4cMi7KMRaFPP3m/advisory-on-the-transition-to-post-quantum-acid-trips"
       },
       {
-        "title": "You Should Start a PauseAI Chapter (Or Join the Nearest One)",
-        "url": "https://www.lesswrong.com/posts/fxGkkPsd3BqNKnyyq/you-should-start-a-pauseai-chapter-or-join-the-nearest-one"
+        "title": "Weight-burned ASICs: How AI will solve robotics sooner than you\u2019d think",
+        "url": "https://www.lesswrong.com/posts/8RCjwSdKSrpBixDwC/weight-burned-asics-how-ai-will-solve-robotics-sooner-than"
       },
       {
-        "title": "Training Humans with AI Can Change Workforce Personality",
-        "url": "https://www.lesswrong.com/posts/riYQc8yfdPWs2ibeb/training-humans-with-ai-can-change-workforce-personality"
+        "title": "An Essay Containing My Contempt",
+        "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt"
       },
       {
-        "title": "The Importance of End-of-Life Welfare",
-        "url": "https://www.lesswrong.com/posts/mkSpRDtwTG6bbHi4Z/the-importance-of-end-of-life-welfare"
+        "title": "Safe uses of possibly-misaligned ASI",
+        "url": "https://www.lesswrong.com/posts/78jLDWuWWiTn3Fmpa/safe-uses-of-possibly-misaligned-asi"
       },
       {
-        "title": "The Stop AI Now (SAIN) Plan",
-        "url": "https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+        "title": "Cryonics is available in the US, Europe, Canada & Australia",
+        "url": "https://www.lesswrong.com/posts/ziwLfi8SagppgJ5Bb/cryonics-is-available-in-the-us-europe-canada-and-australia-1"
       },
       {
-        "title": "Adverbs Preceding \"Verifiable Tasks\"",
-        "url": "https://www.lesswrong.com/posts/mqxSvsJ985Lz5k5hM/adverbs-preceding-verifiable-tasks"
+        "title": "Anthropic Report on RSI (Linkpost)",
+        "url": "https://www.lesswrong.com/posts/xHiz7QEG5ekg5ixX4/anthropic-report-on-rsi-linkpost"
       },
       {
-        "title": "Which Stop To Transfer At?",
-        "url": "https://www.lesswrong.com/posts/yMChLFx7xgzAA4vxi/which-stop-to-transfer-at"
+        "title": "You can just do things",
+        "url": "https://www.lesswrong.com/posts/EYT5WMyW44LMDcwfW/you-can-just-do-things"
       },
       {
-        "title": "SAT Debate and Game Information",
-        "url": "https://www.lesswrong.com/posts/PtAHzCjQAnLwsvhbv/sat-debate-and-game-information"
+        "title": "Taste Is a Chess-Like Skill",
+        "url": "https://www.lesswrong.com/posts/Jvg8thm7LWzZd9Cpw/taste-is-a-chess-like-skill"
       },
       {
-        "title": "Hand over what, exactly?",
-        "url": "https://www.lesswrong.com/posts/Z3EcXKTrvAA5LiNTv/hand-over-what-exactly"
+        "title": "Testing Nano Banana 3 on Hypothetical Things",
+        "url": "https://www.lesswrong.com/posts/5ZAD5wuXRjiRoAEPo/testing-nano-banana-3-on-hypothetical-things"
       },
       {
-        "title": "Please don't filter pretraining data",
-        "url": "https://www.lesswrong.com/posts/eNWs5hTbCLHLrnGwK/please-don-t-filter-pretraining-data"
+        "title": "Could we just stop using AI?",
+        "url": "https://www.lesswrong.com/posts/hGe8EhCtFxCj5W7cp/could-we-just-stop-using-ai"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "url": "https://arxiv.org/abs/2612.15599"
+      },
+      {
+        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "url": "https://arxiv.org/abs/2612.15625"
+      },
+      {
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "url": "https://arxiv.org/abs/2612.15631"
+      },
+      {
+        "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+        "url": "https://arxiv.org/abs/2612.15677"
+      },
+      {
+        "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+        "url": "https://arxiv.org/abs/2612.15697"
+      },
+      {
+        "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+        "url": "https://arxiv.org/abs/2612.15820"
+      },
+      {
+        "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+        "url": "https://arxiv.org/abs/2612.15841"
+      },
+      {
+        "title": "Personal Agent Market with Verification",
+        "url": "https://arxiv.org/abs/2612.15861"
+      },
+      {
+        "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+        "url": "https://arxiv.org/abs/2612.15896"
+      },
+      {
+        "title": "Agentic Skill Attribution via Causal Graph Discovery",
+        "url": "https://arxiv.org/abs/2612.15898"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
@@ -117,6 +158,10 @@
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
         "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
+      },
+      {
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "url": "https://www.anthropic.com/news/news/risk-report-updates"
       },
       {
         "title": "Joint statement on transition to post-quantum cryptography",
@@ -145,10 +190,6 @@
       {
         "title": "Partnerships",
         "url": "https://www.anthropic.com/news/news/partnerships"
-      },
-      {
-        "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-        "url": "https://www.anthropic.com/news/news/s1-sec"
       }
     ]
   }
