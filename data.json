@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Advisory on the transition to post-quantum acid trips",
-        "url": "https://www.lesswrong.com/posts/8GR4cMi7KMRaFPP3m/advisory-on-the-transition-to-post-quantum-acid-trips"
+        "title": "Analytical Lenses for Large-Scale Multi-Agent Systems",
+        "url": "https://www.lesswrong.com/posts/FxtvCTsTeADcT8XgH/analytical-lenses-for-large-scale-multi-agent-systems"
       },
       {
-        "title": "Weight-burned ASICs: How AI will solve robotics sooner than you\u2019d think",
-        "url": "https://www.lesswrong.com/posts/8RCjwSdKSrpBixDwC/weight-burned-asics-how-ai-will-solve-robotics-sooner-than"
+        "title": "Where\u2019s the geometry in SimpleFold2?",
+        "url": "https://www.lesswrong.com/posts/E63crguBac2CAbxN7/where-s-the-geometry-in-simplefold2"
       },
       {
-        "title": "An Essay Containing My Contempt",
-        "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt"
+        "title": "Open problems for technical researchers thinking about AI policy",
+        "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
       },
       {
-        "title": "Safe uses of possibly-misaligned ASI",
-        "url": "https://www.lesswrong.com/posts/78jLDWuWWiTn3Fmpa/safe-uses-of-possibly-misaligned-asi"
+        "title": "Verba Ratio: a dedicated place to read LessWrong classics",
+        "url": "https://www.lesswrong.com/posts/duBHEpxbzebimFjj7/verba-ratio-a-dedicated-place-to-read-lesswrong-classics"
       },
       {
-        "title": "Cryonics is available in the US, Europe, Canada & Australia",
-        "url": "https://www.lesswrong.com/posts/ziwLfi8SagppgJ5Bb/cryonics-is-available-in-the-us-europe-canada-and-australia-1"
+        "title": "Can models align themselves?",
+        "url": "https://www.lesswrong.com/posts/FxBqLa9b3Kq2N5zM6/can-models-align-themselves"
       },
       {
-        "title": "Anthropic Report on RSI (Linkpost)",
-        "url": "https://www.lesswrong.com/posts/xHiz7QEG5ekg5ixX4/anthropic-report-on-rsi-linkpost"
+        "title": "Anthropic's \"Alignment Continuity\" Argument is Very Dangerous",
+        "url": "https://www.lesswrong.com/posts/gZZeGawgnCFDtiiBq/anthropic-s-alignment-continuity-argument-is-very-dangerous"
       },
       {
-        "title": "You can just do things",
-        "url": "https://www.lesswrong.com/posts/EYT5WMyW44LMDcwfW/you-can-just-do-things"
+        "title": "Dario Amodei Is TIME\u2019s 2026 Person of the Year",
+        "url": "https://www.lesswrong.com/posts/9CP4BPgzwffR6LwR4/dario-amodei-is-time-s-2026-person-of-the-year"
       },
       {
-        "title": "Taste Is a Chess-Like Skill",
-        "url": "https://www.lesswrong.com/posts/Jvg8thm7LWzZd9Cpw/taste-is-a-chess-like-skill"
+        "title": "What Does a Misaligned AI Do (or modern in-context scheming capabilities)",
+        "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming"
       },
       {
-        "title": "Testing Nano Banana 3 on Hypothetical Things",
-        "url": "https://www.lesswrong.com/posts/5ZAD5wuXRjiRoAEPo/testing-nano-banana-3-on-hypothetical-things"
+        "title": "Why Do Some Writers Get Drunk and Others Take Stimulants?",
+        "url": "https://www.lesswrong.com/posts/MuCh8EYy3CLmJRv6W/why-do-some-writers-get-drunk-and-others-take-stimulants"
       },
       {
-        "title": "Could we just stop using AI?",
-        "url": "https://www.lesswrong.com/posts/hGe8EhCtFxCj5W7cp/could-we-just-stop-using-ai"
+        "title": "Decision layers in LLMs",
+        "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
       }
     ]
   },
@@ -49,6 +49,10 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Ambitious mechanistic estimation",
+        "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+      },
       {
         "title": "The Stop AI Now (SAIN) Plan",
         "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
@@ -84,10 +88,6 @@
       {
         "title": "How I'm thinking about different types of automated alignment",
         "url": "https://www.alignmentforum.org/posts/NFkj9J2BBLSjNuH5G/how-i-m-thinking-about-different-types-of-automated"
-      },
-      {
-        "title": "Delaying Internal Deployments Until After X Days of Safety Testing",
-        "url": "https://www.alignmentforum.org/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-        "url": "https://arxiv.org/abs/2612.15599"
-      },
-      {
-        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-        "url": "https://arxiv.org/abs/2612.15625"
-      },
-      {
-        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "url": "https://arxiv.org/abs/2612.15631"
-      },
-      {
-        "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-        "url": "https://arxiv.org/abs/2612.15677"
-      },
-      {
-        "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-        "url": "https://arxiv.org/abs/2612.15697"
-      },
-      {
-        "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-        "url": "https://arxiv.org/abs/2612.15820"
-      },
-      {
-        "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-        "url": "https://arxiv.org/abs/2612.15841"
-      },
-      {
-        "title": "Personal Agent Market with Verification",
-        "url": "https://arxiv.org/abs/2612.15861"
-      },
-      {
-        "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-        "url": "https://arxiv.org/abs/2612.15896"
-      },
-      {
-        "title": "Agentic Skill Attribution via Causal Graph Discovery",
-        "url": "https://arxiv.org/abs/2612.15898"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
