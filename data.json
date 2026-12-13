@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Analytical Lenses for Large-Scale Multi-Agent Systems",
-        "url": "https://www.lesswrong.com/posts/FxtvCTsTeADcT8XgH/analytical-lenses-for-large-scale-multi-agent-systems"
+        "title": "Parenting tip: You have to try a bite",
+        "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
       },
       {
-        "title": "Where\u2019s the geometry in SimpleFold2?",
-        "url": "https://www.lesswrong.com/posts/E63crguBac2CAbxN7/where-s-the-geometry-in-simplefold2"
+        "title": "An attempt at replicating the OAI monitor-suppression incident",
+        "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
       },
       {
-        "title": "Open problems for technical researchers thinking about AI policy",
-        "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
+        "title": "Billy Goat Farm Dandling",
+        "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
       },
       {
-        "title": "Verba Ratio: a dedicated place to read LessWrong classics",
-        "url": "https://www.lesswrong.com/posts/duBHEpxbzebimFjj7/verba-ratio-a-dedicated-place-to-read-lesswrong-classics"
+        "title": "USG Does Not Coherently Love Americans Because It Is Deathist",
+        "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
       },
       {
-        "title": "Can models align themselves?",
-        "url": "https://www.lesswrong.com/posts/FxBqLa9b3Kq2N5zM6/can-models-align-themselves"
+        "title": "You Don't Have to Be an AI Doomer to Work on AI Safety",
+        "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
       },
       {
-        "title": "Anthropic's \"Alignment Continuity\" Argument is Very Dangerous",
-        "url": "https://www.lesswrong.com/posts/gZZeGawgnCFDtiiBq/anthropic-s-alignment-continuity-argument-is-very-dangerous"
+        "title": "Averyman's Decision",
+        "url": "https://www.lesswrong.com/posts/jfeaqz9AQvRqXxdSa/averyman-s-decision"
       },
       {
-        "title": "Dario Amodei Is TIME\u2019s 2026 Person of the Year",
-        "url": "https://www.lesswrong.com/posts/9CP4BPgzwffR6LwR4/dario-amodei-is-time-s-2026-person-of-the-year"
+        "title": "A No-Coincidence Principle for Local Search",
+        "url": "https://www.lesswrong.com/posts/P6hHY3hfTCnFf2w6b/a-no-coincidence-principle-for-local-search"
       },
       {
-        "title": "What Does a Misaligned AI Do (or modern in-context scheming capabilities)",
-        "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming"
+        "title": "A Somewhat Optimistic Outlook on AI",
+        "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai"
       },
       {
-        "title": "Why Do Some Writers Get Drunk and Others Take Stimulants?",
-        "url": "https://www.lesswrong.com/posts/MuCh8EYy3CLmJRv6W/why-do-some-writers-get-drunk-and-others-take-stimulants"
+        "title": "Alignment: Fake It Until You Make It",
+        "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
       },
       {
-        "title": "Decision layers in LLMs",
-        "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
+        "title": "Eliezer Yudkowsky and the Spirit of Cooperation",
+        "url": "https://www.lesswrong.com/posts/LGND5zfw8gbxY9nkv/eliezer-yudkowsky-and-the-spirit-of-cooperation"
       }
     ]
   },
@@ -49,6 +49,10 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+        "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+      },
       {
         "title": "Ambitious mechanistic estimation",
         "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
@@ -84,10 +88,6 @@
       {
         "title": "Looping a transformer increases no-CoT capabilities more\u00a0than general capabilities",
         "url": "https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more"
-      },
-      {
-        "title": "How I'm thinking about different types of automated alignment",
-        "url": "https://www.alignmentforum.org/posts/NFkj9J2BBLSjNuH5G/how-i-m-thinking-about-different-types-of-automated"
       }
     ]
   },
