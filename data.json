@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
+        "title": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
+        "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+      },
+      {
+        "title": "Some open problems in CLR\u2019s SPI agenda",
+        "url": "https://www.lesswrong.com/posts/xFFnKkDmWKuYJjMsY/some-open-problems-in-clr-s-spi-agenda"
+      },
+      {
+        "title": "Modeling a Multi-Belled Rotary Cornet",
+        "url": "https://www.lesswrong.com/posts/iBrfksHYjDMTfjLs4/modeling-a-multi-belled-rotary-cornet"
+      },
+      {
+        "title": "Right now is more different than ever",
+        "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+      },
+      {
+        "title": "Comparing frontier pretraining without sharing held-out data or model weights",
+        "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+      },
+      {
+        "title": "Risk Rises For Anthropic\u2019s Model 7",
+        "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+      },
+      {
+        "title": "Walking through Perfect Condensation",
+        "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation"
+      },
+      {
+        "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+        "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
+      },
+      {
         "title": "Parenting tip: You have to try a bite",
         "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
       },
       {
         "title": "An attempt at replicating the OAI monitor-suppression incident",
         "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
-      },
-      {
-        "title": "Billy Goat Farm Dandling",
-        "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
-      },
-      {
-        "title": "USG Does Not Coherently Love Americans Because It Is Deathist",
-        "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
-      },
-      {
-        "title": "You Don't Have to Be an AI Doomer to Work on AI Safety",
-        "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
-      },
-      {
-        "title": "Averyman's Decision",
-        "url": "https://www.lesswrong.com/posts/jfeaqz9AQvRqXxdSa/averyman-s-decision"
-      },
-      {
-        "title": "A No-Coincidence Principle for Local Search",
-        "url": "https://www.lesswrong.com/posts/P6hHY3hfTCnFf2w6b/a-no-coincidence-principle-for-local-search"
-      },
-      {
-        "title": "A Somewhat Optimistic Outlook on AI",
-        "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai"
-      },
-      {
-        "title": "Alignment: Fake It Until You Make It",
-        "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
-      },
-      {
-        "title": "Eliezer Yudkowsky and the Spirit of Cooperation",
-        "url": "https://www.lesswrong.com/posts/LGND5zfw8gbxY9nkv/eliezer-yudkowsky-and-the-spirit-of-cooperation"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+        "url": "https://arxiv.org/abs/2612.17398"
+      },
+      {
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "url": "https://arxiv.org/abs/2612.17405"
+      },
+      {
+        "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+        "url": "https://arxiv.org/abs/2612.17422"
+      },
+      {
+        "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+        "url": "https://arxiv.org/abs/2612.17425"
+      },
+      {
+        "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+        "url": "https://arxiv.org/abs/2612.17446"
+      },
+      {
+        "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+        "url": "https://arxiv.org/abs/2612.17451"
+      },
+      {
+        "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+        "url": "https://arxiv.org/abs/2612.17452"
+      },
+      {
+        "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+        "url": "https://arxiv.org/abs/2612.17453"
+      },
+      {
+        "title": "When Should Agents Build Reusable Tools?",
+        "url": "https://arxiv.org/abs/2612.17463"
+      },
+      {
+        "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+        "url": "https://arxiv.org/abs/2612.17495"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
