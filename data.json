@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
-        "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+        "title": "Almost Everybody Likes Astra 6.3",
+        "url": "https://www.lesswrong.com/posts/FiHzJqqnqzy7bqndZ/almost-everybody-likes-astra-6-3"
       },
       {
-        "title": "Some open problems in CLR\u2019s SPI agenda",
-        "url": "https://www.lesswrong.com/posts/xFFnKkDmWKuYJjMsY/some-open-problems-in-clr-s-spi-agenda"
+        "title": "Problem with ZK Inference in AI safety",
+        "url": "https://www.lesswrong.com/posts/iSw5EiMKZWAaakBMW/problem-with-zk-inference-in-ai-safety-1"
       },
       {
-        "title": "Modeling a Multi-Belled Rotary Cornet",
-        "url": "https://www.lesswrong.com/posts/iBrfksHYjDMTfjLs4/modeling-a-multi-belled-rotary-cornet"
+        "title": "Imperfect Reconstruction in Condensation",
+        "url": "https://www.lesswrong.com/posts/uMBDCu2KM2tE3bChJ/imperfect-reconstruction-in-condensation"
       },
       {
-        "title": "Right now is more different than ever",
-        "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+        "title": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
+        "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works"
       },
       {
-        "title": "Comparing frontier pretraining without sharing held-out data or model weights",
-        "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+        "title": "Elasticity of substitution: an extremely underrated concept",
+        "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept"
       },
       {
-        "title": "Risk Rises For Anthropic\u2019s Model 7",
-        "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+        "title": "AI is more than doubling output across mathematics",
+        "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics"
       },
       {
-        "title": "Walking through Perfect Condensation",
-        "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation"
+        "title": "The Algolanche",
+        "url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche"
       },
       {
-        "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
-        "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
+        "title": "There may be no clean direction for deception in language models",
+        "url": "https://www.lesswrong.com/posts/6YPufbjBnBGL9JxsE/there-may-be-no-clean-direction-for-deception-in-language"
       },
       {
-        "title": "Parenting tip: You have to try a bite",
-        "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
+        "title": "California's 2026 AI safety report: an explainer",
+        "url": "https://www.lesswrong.com/posts/EBFqm8QtN7haGYypQ/california-s-2026-ai-safety-report-an-explainer"
       },
       {
-        "title": "An attempt at replicating the OAI monitor-suppression incident",
-        "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
+        "title": "Basic properties of distillation seem under-researched in AI safety",
+        "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
       }
     ]
   },
@@ -106,44 +106,44 @@
     "url": "https://arxiv.org",
     "articles": [
       {
-        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-        "url": "https://arxiv.org/abs/2612.17398"
+        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+        "url": "https://arxiv.org/abs/2612.19048"
       },
       {
-        "title": "LLMs as Automated Trading Strategy Generators",
-        "url": "https://arxiv.org/abs/2612.17405"
+        "title": "The Last Mile of Model Safety: Targeted Model Repair",
+        "url": "https://arxiv.org/abs/2612.19057"
       },
       {
-        "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-        "url": "https://arxiv.org/abs/2612.17422"
+        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+        "url": "https://arxiv.org/abs/2612.19067"
       },
       {
-        "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-        "url": "https://arxiv.org/abs/2612.17425"
+        "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+        "url": "https://arxiv.org/abs/2612.19157"
       },
       {
-        "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-        "url": "https://arxiv.org/abs/2612.17446"
+        "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+        "url": "https://arxiv.org/abs/2612.19200"
       },
       {
-        "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-        "url": "https://arxiv.org/abs/2612.17451"
+        "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+        "url": "https://arxiv.org/abs/2612.19215"
       },
       {
-        "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-        "url": "https://arxiv.org/abs/2612.17452"
+        "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "url": "https://arxiv.org/abs/2612.19228"
       },
       {
-        "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-        "url": "https://arxiv.org/abs/2612.17453"
+        "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+        "url": "https://arxiv.org/abs/2612.19234"
       },
       {
-        "title": "When Should Agents Build Reusable Tools?",
-        "url": "https://arxiv.org/abs/2612.17463"
+        "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+        "url": "https://arxiv.org/abs/2612.19275"
       },
       {
-        "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-        "url": "https://arxiv.org/abs/2612.17495"
+        "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+        "url": "https://arxiv.org/abs/2612.19276"
       }
     ]
   },
