@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Almost Everybody Likes Astra 6.3",
-        "url": "https://www.lesswrong.com/posts/FiHzJqqnqzy7bqndZ/almost-everybody-likes-astra-6-3"
+        "title": "Trying to review AI safety-related posts and their impact",
+        "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
       },
       {
-        "title": "Problem with ZK Inference in AI safety",
-        "url": "https://www.lesswrong.com/posts/iSw5EiMKZWAaakBMW/problem-with-zk-inference-in-ai-safety-1"
+        "title": "the fundamentals are best described by mathematics rather than words",
+        "url": "https://www.lesswrong.com/posts/vmKPBRZBRoPpG64Ab/the-fundamentals-are-best-described-by-mathematics-rather"
       },
       {
-        "title": "Imperfect Reconstruction in Condensation",
-        "url": "https://www.lesswrong.com/posts/uMBDCu2KM2tE3bChJ/imperfect-reconstruction-in-condensation"
+        "title": "A Generative Model of Contextual Integrity And Identity Theft",
+        "url": "https://www.lesswrong.com/posts/fviCaBMvMsz88cJtN/a-generative-model-of-contextual-integrity-and-identity-1"
       },
       {
-        "title": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
-        "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works"
+        "title": "Lean is the True Winner in the Millennium Prize Saga",
+        "url": "https://www.lesswrong.com/posts/qYKLRLbwygF8vCu2r/lean-is-the-true-winner-in-the-millennium-prize-saga"
       },
       {
-        "title": "Elasticity of substitution: an extremely underrated concept",
-        "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept"
+        "title": "When Chinese breaks HHH alignment",
+        "url": "https://www.lesswrong.com/posts/d2bdDhipbFum5Guev/when-chinese-breaks-hhh-alignment"
       },
       {
-        "title": "AI is more than doubling output across mathematics",
-        "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics"
+        "title": "Extreme Power Concentration is Beginning",
+        "url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning"
       },
       {
-        "title": "The Algolanche",
-        "url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche"
+        "title": "Absolutely Spectacular Design",
+        "url": "https://www.lesswrong.com/posts/mGYEwmcBWAbujs6qC/absolutely-spectacular-design"
       },
       {
-        "title": "There may be no clean direction for deception in language models",
-        "url": "https://www.lesswrong.com/posts/6YPufbjBnBGL9JxsE/there-may-be-no-clean-direction-for-deception-in-language"
+        "title": "Why I think AI risk and job loss are real possibilities",
+        "url": "https://www.lesswrong.com/posts/QzkgXMWrinsHxGfkR/why-i-think-ai-risk-and-job-loss-are-real-possibilities"
       },
       {
-        "title": "California's 2026 AI safety report: an explainer",
-        "url": "https://www.lesswrong.com/posts/EBFqm8QtN7haGYypQ/california-s-2026-ai-safety-report-an-explainer"
+        "title": "Pretraining's Role in Reward Hacking Is Underappreciated",
+        "url": "https://www.lesswrong.com/posts/kcqoSQ6LXBEnZK5T7/pretraining-s-role-in-reward-hacking-is-underappreciated"
       },
       {
-        "title": "Basic properties of distillation seem under-researched in AI safety",
-        "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
+        "title": "Stupid Questions Open Thread",
+        "url": "https://www.lesswrong.com/posts/4YTtQBhRY23jTKu9i/stupid-questions-open-thread-1"
       }
     ]
   },
@@ -49,6 +49,10 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Current Research Threads in Agent Foundations at Resolution",
+        "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+      },
       {
         "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
         "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
@@ -84,10 +88,6 @@
       {
         "title": "Solomonoff induction with reflective oracles",
         "url": "https://www.alignmentforum.org/posts/nvrFYAwciyyj9T5ir/solomonoff-induction-with-reflective-oracles"
-      },
-      {
-        "title": "Looping a transformer increases no-CoT capabilities more\u00a0than general capabilities",
-        "url": "https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-        "url": "https://arxiv.org/abs/2612.19048"
-      },
-      {
-        "title": "The Last Mile of Model Safety: Targeted Model Repair",
-        "url": "https://arxiv.org/abs/2612.19057"
-      },
-      {
-        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-        "url": "https://arxiv.org/abs/2612.19067"
-      },
-      {
-        "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-        "url": "https://arxiv.org/abs/2612.19157"
-      },
-      {
-        "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-        "url": "https://arxiv.org/abs/2612.19200"
-      },
-      {
-        "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-        "url": "https://arxiv.org/abs/2612.19215"
-      },
-      {
-        "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-        "url": "https://arxiv.org/abs/2612.19228"
-      },
-      {
-        "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-        "url": "https://arxiv.org/abs/2612.19234"
-      },
-      {
-        "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
-        "url": "https://arxiv.org/abs/2612.19275"
-      },
-      {
-        "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
-        "url": "https://arxiv.org/abs/2612.19276"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
@@ -158,6 +117,14 @@
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
         "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
+      },
+      {
+        "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia\u2019s war in Ukraine",
+        "url": "https://www.anthropic.com/news/news/disrupting-deceptive-recruitment-russia"
+      },
+      {
+        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "url": "https://www.anthropic.com/news/news/policy-principles-embedded-evaluators"
       },
       {
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -182,14 +149,6 @@
       {
         "title": "AI for Science expands to foundations and research institutions",
         "url": "https://www.anthropic.com/news/news/ai-for-science-expands-foundations-research-institutions"
-      },
-      {
-        "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-        "url": "https://www.anthropic.com/news/news/expanding-partnership-gsa"
-      },
-      {
-        "title": "Partnerships",
-        "url": "https://www.anthropic.com/news/news/partnerships"
       }
     ]
   }
