@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Trying to review AI safety-related posts and their impact",
-        "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
+        "title": "When could AI survive without us?",
+        "url": "https://www.lesswrong.com/posts/ss4oaakiXLe4trqsn/when-could-ai-survive-without-us"
       },
       {
-        "title": "the fundamentals are best described by mathematics rather than words",
-        "url": "https://www.lesswrong.com/posts/vmKPBRZBRoPpG64Ab/the-fundamentals-are-best-described-by-mathematics-rather"
+        "title": "(L\u00f6b v. United States) v. (Curry v. United States)",
+        "url": "https://www.lesswrong.com/posts/8uKDmHtQjRKsDzDci/loeb-v-united-states-v-curry-v-united-states"
       },
       {
-        "title": "A Generative Model of Contextual Integrity And Identity Theft",
-        "url": "https://www.lesswrong.com/posts/fviCaBMvMsz88cJtN/a-generative-model-of-contextual-integrity-and-identity-1"
+        "title": "Compilation of my jhana experiences in 2025",
+        "url": "https://www.lesswrong.com/posts/AiW6q2BmKmyzgsXo4/compilation-of-my-jhana-experiences-in-2025"
       },
       {
-        "title": "Lean is the True Winner in the Millennium Prize Saga",
-        "url": "https://www.lesswrong.com/posts/qYKLRLbwygF8vCu2r/lean-is-the-true-winner-in-the-millennium-prize-saga"
+        "title": "Some weird things about chips: part 2",
+        "url": "https://www.lesswrong.com/posts/rkWE9rsbjn2MnwEAN/some-weird-things-about-chips-part-2"
       },
       {
-        "title": "When Chinese breaks HHH alignment",
-        "url": "https://www.lesswrong.com/posts/d2bdDhipbFum5Guev/when-chinese-breaks-hhh-alignment"
+        "title": "My Statement for Rhode Island v. OpenAI",
+        "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"
       },
       {
-        "title": "Extreme Power Concentration is Beginning",
-        "url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning"
+        "title": "Obstacles to Scalable Oversight",
+        "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1"
       },
       {
-        "title": "Absolutely Spectacular Design",
-        "url": "https://www.lesswrong.com/posts/mGYEwmcBWAbujs6qC/absolutely-spectacular-design"
+        "title": "Interpersonal Attention",
+        "url": "https://www.lesswrong.com/posts/5WK4eKbQhqyhyHozF/interpersonal-attention"
       },
       {
-        "title": "Why I think AI risk and job loss are real possibilities",
-        "url": "https://www.lesswrong.com/posts/QzkgXMWrinsHxGfkR/why-i-think-ai-risk-and-job-loss-are-real-possibilities"
+        "title": "Considering supporting Evitable?",
+        "url": "https://www.lesswrong.com/posts/hiRBoSyx8BnLHByzF/considering-supporting-evitable"
       },
       {
-        "title": "Pretraining's Role in Reward Hacking Is Underappreciated",
-        "url": "https://www.lesswrong.com/posts/kcqoSQ6LXBEnZK5T7/pretraining-s-role-in-reward-hacking-is-underappreciated"
+        "title": "Empirical Scalable Oversight at Resolution",
+        "url": "https://www.lesswrong.com/posts/fgh4fhyYxWx3AAcJN/empirical-scalable-oversight-at-resolution"
       },
       {
-        "title": "Stupid Questions Open Thread",
-        "url": "https://www.lesswrong.com/posts/4YTtQBhRY23jTKu9i/stupid-questions-open-thread-1"
+        "title": "ACX Meetup Boyar: The Second Worst Job in the World",
+        "url": "https://www.lesswrong.com/posts/3XyThhGB2oC5wq7NB/acx-meetup-boyar-the-second-worst-job-in-the-world"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "url": "https://arxiv.org/abs/2612.22966"
+      },
+      {
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "url": "https://arxiv.org/abs/2612.22969"
+      },
+      {
+        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+        "url": "https://arxiv.org/abs/2612.22981"
+      },
+      {
+        "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+        "url": "https://arxiv.org/abs/2612.22994"
+      },
+      {
+        "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+        "url": "https://arxiv.org/abs/2612.22997"
+      },
+      {
+        "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+        "url": "https://arxiv.org/abs/2612.23011"
+      },
+      {
+        "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+        "url": "https://arxiv.org/abs/2612.23020"
+      },
+      {
+        "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+        "url": "https://arxiv.org/abs/2612.23041"
+      },
+      {
+        "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+        "url": "https://arxiv.org/abs/2612.23085"
+      },
+      {
+        "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+        "url": "https://arxiv.org/abs/2612.23123"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
@@ -119,16 +160,20 @@
         "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
       },
       {
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "url": "https://www.anthropic.com/news/news/risk-report-updates"
+      },
+      {
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "url": "https://www.anthropic.com/news/news/model-hardware-standard-arm"
+      },
+      {
         "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia\u2019s war in Ukraine",
         "url": "https://www.anthropic.com/news/news/disrupting-deceptive-recruitment-russia"
       },
       {
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
         "url": "https://www.anthropic.com/news/news/policy-principles-embedded-evaluators"
-      },
-      {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "url": "https://www.anthropic.com/news/news/risk-report-updates"
       },
       {
         "title": "Joint statement on transition to post-quantum cryptography",
@@ -145,10 +190,6 @@
       {
         "title": "Anthropic launches roadshow for proposed initial public offering",
         "url": "https://www.anthropic.com/news/news/roadshow-launch"
-      },
-      {
-        "title": "AI for Science expands to foundations and research institutions",
-        "url": "https://www.anthropic.com/news/news/ai-for-science-expands-foundations-research-institutions"
       }
     ]
   }
