@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "When could AI survive without us?",
-        "url": "https://www.lesswrong.com/posts/ss4oaakiXLe4trqsn/when-could-ai-survive-without-us"
+        "title": "Interventions to reduce reward hacking: promises help, deals don't",
+        "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
       },
       {
-        "title": "(L\u00f6b v. United States) v. (Curry v. United States)",
-        "url": "https://www.lesswrong.com/posts/8uKDmHtQjRKsDzDci/loeb-v-united-states-v-curry-v-united-states"
+        "title": "AI safety needs structured evidence",
+        "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
       },
       {
-        "title": "Compilation of my jhana experiences in 2025",
-        "url": "https://www.lesswrong.com/posts/AiW6q2BmKmyzgsXo4/compilation-of-my-jhana-experiences-in-2025"
+        "title": "Where you can help with AI safety communications work",
+        "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work"
       },
       {
-        "title": "Some weird things about chips: part 2",
-        "url": "https://www.lesswrong.com/posts/rkWE9rsbjn2MnwEAN/some-weird-things-about-chips-part-2"
+        "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+        "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize"
       },
       {
-        "title": "My Statement for Rhode Island v. OpenAI",
-        "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"
+        "title": "RSI-too-soon & more web estimation problems with AI trials",
+        "url": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials"
       },
       {
-        "title": "Obstacles to Scalable Oversight",
-        "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1"
+        "title": "Why I like input controls for pacing AI development",
+        "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
       },
       {
-        "title": "Interpersonal Attention",
-        "url": "https://www.lesswrong.com/posts/5WK4eKbQhqyhyHozF/interpersonal-attention"
+        "title": "Plumbers in peril",
+        "url": "https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-peril"
       },
       {
-        "title": "Considering supporting Evitable?",
-        "url": "https://www.lesswrong.com/posts/hiRBoSyx8BnLHByzF/considering-supporting-evitable"
+        "title": "Sunlight Fund, 4 weeks in",
+        "url": "https://www.lesswrong.com/posts/xPerFCDkQskDgcoCs/sunlight-fund-4-weeks-in"
       },
       {
-        "title": "Empirical Scalable Oversight at Resolution",
-        "url": "https://www.lesswrong.com/posts/fgh4fhyYxWx3AAcJN/empirical-scalable-oversight-at-resolution"
+        "title": "Reinforcing long-term AI R&D decision-making can make models covertly resist correction",
+        "url": "https://www.lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make"
       },
       {
-        "title": "ACX Meetup Boyar: The Second Worst Job in the World",
-        "url": "https://www.lesswrong.com/posts/3XyThhGB2oC5wq7NB/acx-meetup-boyar-the-second-worst-job-in-the-world"
+        "title": "Linkpost: Evidence from scaling agents at Anthropic",
+        "url": "https://www.lesswrong.com/posts/xmBYhpaECMRJjKo8m/linkpost-evidence-from-scaling-agents-at-anthropic"
       }
     ]
   },
@@ -106,44 +106,44 @@
     "url": "https://arxiv.org",
     "articles": [
       {
-        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-        "url": "https://arxiv.org/abs/2612.22966"
+        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "url": "https://arxiv.org/abs/2612.25152"
       },
       {
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "url": "https://arxiv.org/abs/2612.22969"
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "url": "https://arxiv.org/abs/2612.25160"
       },
       {
-        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-        "url": "https://arxiv.org/abs/2612.22981"
+        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "url": "https://arxiv.org/abs/2612.25177"
       },
       {
-        "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-        "url": "https://arxiv.org/abs/2612.22994"
+        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+        "url": "https://arxiv.org/abs/2612.25198"
       },
       {
-        "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-        "url": "https://arxiv.org/abs/2612.22997"
+        "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+        "url": "https://arxiv.org/abs/2612.25217"
       },
       {
-        "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-        "url": "https://arxiv.org/abs/2612.23011"
+        "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+        "url": "https://arxiv.org/abs/2612.25247"
       },
       {
-        "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-        "url": "https://arxiv.org/abs/2612.23020"
+        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+        "url": "https://arxiv.org/abs/2612.25282"
       },
       {
-        "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-        "url": "https://arxiv.org/abs/2612.23041"
+        "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+        "url": "https://arxiv.org/abs/2612.25352"
       },
       {
-        "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
-        "url": "https://arxiv.org/abs/2612.23085"
+        "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+        "url": "https://arxiv.org/abs/2612.25357"
       },
       {
-        "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
-        "url": "https://arxiv.org/abs/2612.23123"
+        "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+        "url": "https://arxiv.org/abs/2612.25373"
       }
     ]
   },
@@ -156,12 +156,12 @@
         "url": "https://www.anthropic.com/news/news/announcements"
       },
       {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-        "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
-      },
-      {
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
         "url": "https://www.anthropic.com/news/news/risk-report-updates"
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+        "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
       },
       {
         "title": "Advancing the Model Hardware Standard with Arm",
