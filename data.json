@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Interventions to reduce reward hacking: promises help, deals don't",
-        "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
+        "title": "Adversarial Ablation as a More Robust Metric for Mechanistic Interpretability",
+        "url": "https://www.lesswrong.com/posts/NfpRDqzJXafv7qgeq/adversarial-ablation-as-a-more-robust-metric-for-mechanistic"
       },
       {
-        "title": "AI safety needs structured evidence",
-        "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
+        "title": "State Attorneys General Sue to Halt AI R&D",
+        "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
       },
       {
-        "title": "Where you can help with AI safety communications work",
-        "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work"
+        "title": "Takeaways from \u201cPretraining Data Can Play a Large Role in Misalignment\u201d",
+        "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
       },
       {
-        "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
-        "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize"
+        "title": "Shrimp, Cows, Hnau: On What We Owe AI",
+        "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
       },
       {
-        "title": "RSI-too-soon & more web estimation problems with AI trials",
-        "url": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials"
+        "title": "MATS Summer 2027 - Apply by January 10th",
+        "url": "https://www.lesswrong.com/posts/5JGqkZLEH8eGSpLid/mats-summer-2027-apply-by-january-10th"
       },
       {
-        "title": "Why I like input controls for pacing AI development",
-        "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
       },
       {
-        "title": "Plumbers in peril",
-        "url": "https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-peril"
+        "title": "Regularization",
+        "url": "https://www.lesswrong.com/posts/W9u8jvg4ZvtRnHp5i/regularization"
       },
       {
-        "title": "Sunlight Fund, 4 weeks in",
-        "url": "https://www.lesswrong.com/posts/xPerFCDkQskDgcoCs/sunlight-fund-4-weeks-in"
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+        "url": "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can"
       },
       {
-        "title": "Reinforcing long-term AI R&D decision-making can make models covertly resist correction",
-        "url": "https://www.lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make"
+        "title": "Control evals are pretty cursed",
+        "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
       },
       {
-        "title": "Linkpost: Evidence from scaling agents at Anthropic",
-        "url": "https://www.lesswrong.com/posts/xmBYhpaECMRJjKo8m/linkpost-evidence-from-scaling-agents-at-anthropic"
+        "title": "You can always speak slower",
+        "url": "https://www.lesswrong.com/posts/tixt2vd44vcN2kzuo/you-can-always-speak-slower"
       }
     ]
   },
@@ -49,6 +49,14 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Control evals are pretty cursed",
+        "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+      },
+      {
+        "title": "Open-sourcing replications of 12 system card alignment evaluations",
+        "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+      },
       {
         "title": "Current Research Threads in Agent Foundations at Resolution",
         "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
@@ -80,14 +88,6 @@
       {
         "title": "I don\u2019t expect superposition in transformer MLP neurons",
         "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
-      },
-      {
-        "title": "Comparing AI R&D compute caps and deployment lags",
-        "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags"
-      },
-      {
-        "title": "Solomonoff induction with reflective oracles",
-        "url": "https://www.alignmentforum.org/posts/nvrFYAwciyyj9T5ir/solomonoff-induction-with-reflective-oracles"
       }
     ]
   },
@@ -106,44 +106,44 @@
     "url": "https://arxiv.org",
     "articles": [
       {
-        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-        "url": "https://arxiv.org/abs/2612.25152"
+        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+        "url": "https://arxiv.org/abs/2612.27260"
       },
       {
-        "title": "Calibrating Agentic LLMs for Clinical Prediction",
-        "url": "https://arxiv.org/abs/2612.25160"
+        "title": "Reliable Activation Steering under Sampling",
+        "url": "https://arxiv.org/abs/2612.27282"
       },
       {
-        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-        "url": "https://arxiv.org/abs/2612.25177"
+        "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "url": "https://arxiv.org/abs/2612.27320"
       },
       {
-        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-        "url": "https://arxiv.org/abs/2612.25198"
+        "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+        "url": "https://arxiv.org/abs/2612.27331"
       },
       {
-        "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-        "url": "https://arxiv.org/abs/2612.25217"
+        "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+        "url": "https://arxiv.org/abs/2612.27408"
       },
       {
-        "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-        "url": "https://arxiv.org/abs/2612.25247"
+        "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+        "url": "https://arxiv.org/abs/2612.27429"
       },
       {
-        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-        "url": "https://arxiv.org/abs/2612.25282"
+        "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+        "url": "https://arxiv.org/abs/2612.27533"
       },
       {
-        "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-        "url": "https://arxiv.org/abs/2612.25352"
+        "title": "acumen: optimizing package-specific agentic skills",
+        "url": "https://arxiv.org/abs/2612.27552"
       },
       {
-        "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-        "url": "https://arxiv.org/abs/2612.25357"
+        "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+        "url": "https://arxiv.org/abs/2612.27557"
       },
       {
-        "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-        "url": "https://arxiv.org/abs/2612.25373"
+        "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+        "url": "https://arxiv.org/abs/2612.27575"
       }
     ]
   },
