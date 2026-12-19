@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Adversarial Ablation as a More Robust Metric for Mechanistic Interpretability",
-        "url": "https://www.lesswrong.com/posts/NfpRDqzJXafv7qgeq/adversarial-ablation-as-a-more-robust-metric-for-mechanistic"
+        "title": "\"America Winning AI\" frames that might plausibly work",
+        "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work"
       },
       {
-        "title": "State Attorneys General Sue to Halt AI R&D",
-        "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+        "title": "Fear and hate impair truth-seeking in AI discourse",
+        "url": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse"
       },
       {
-        "title": "Takeaways from \u201cPretraining Data Can Play a Large Role in Misalignment\u201d",
-        "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+        "title": "Twelve Days of Takeoff",
+        "url": "https://www.lesswrong.com/posts/PDACeHcsevoHB659Y/twelve-days-of-takeoff"
       },
       {
-        "title": "Shrimp, Cows, Hnau: On What We Owe AI",
-        "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+        "title": "The local loss landscape of TinyStories",
+        "url": "https://www.lesswrong.com/posts/WxuHp7mSdbXo3HbAZ/the-local-loss-landscape-of-tinystories-1"
       },
       {
-        "title": "MATS Summer 2027 - Apply by January 10th",
-        "url": "https://www.lesswrong.com/posts/5JGqkZLEH8eGSpLid/mats-summer-2027-apply-by-january-10th"
+        "title": "How Powerful Are Anthropic\u2019s Internal Models?",
+        "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
       },
       {
-        "title": "Evil Attractor States in LLMs",
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+        "title": "Don't Starve Yourself to Stop AI",
+        "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai"
       },
       {
-        "title": "Regularization",
-        "url": "https://www.lesswrong.com/posts/W9u8jvg4ZvtRnHp5i/regularization"
+        "title": "A Legal-Economic Framework for AI Control",
+        "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control"
       },
       {
-        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
-        "url": "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can"
+        "title": "Save the world by hanging up posters!",
+        "url": "https://www.lesswrong.com/posts/FKy89dq2uuiAteNjP/save-the-world-by-hanging-up-posters"
       },
       {
-        "title": "Control evals are pretty cursed",
-        "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+        "title": "Introduction to Microclimate",
+        "url": "https://www.lesswrong.com/posts/kMyLMyLrKZCWPwcAf/introduction-to-microclimate"
       },
       {
-        "title": "You can always speak slower",
-        "url": "https://www.lesswrong.com/posts/tixt2vd44vcN2kzuo/you-can-always-speak-slower"
+        "title": "Trying to Avoid RSI and Misalignment",
+        "url": "https://www.lesswrong.com/posts/hRfBFBkCDAQb64pfH/trying-to-avoid-rsi-and-misalignment"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-        "url": "https://arxiv.org/abs/2612.27260"
-      },
-      {
-        "title": "Reliable Activation Steering under Sampling",
-        "url": "https://arxiv.org/abs/2612.27282"
-      },
-      {
-        "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-        "url": "https://arxiv.org/abs/2612.27320"
-      },
-      {
-        "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-        "url": "https://arxiv.org/abs/2612.27331"
-      },
-      {
-        "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-        "url": "https://arxiv.org/abs/2612.27408"
-      },
-      {
-        "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-        "url": "https://arxiv.org/abs/2612.27429"
-      },
-      {
-        "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-        "url": "https://arxiv.org/abs/2612.27533"
-      },
-      {
-        "title": "acumen: optimizing package-specific agentic skills",
-        "url": "https://arxiv.org/abs/2612.27552"
-      },
-      {
-        "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-        "url": "https://arxiv.org/abs/2612.27557"
-      },
-      {
-        "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-        "url": "https://arxiv.org/abs/2612.27575"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
@@ -162,6 +121,14 @@
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
         "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
+      },
+      {
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/news/expanding-safeguards-ai-research"
+      },
+      {
+        "title": "Safeguards",
+        "url": "https://www.anthropic.com/news/news/safeguards"
       },
       {
         "title": "Advancing the Model Hardware Standard with Arm",
@@ -182,14 +149,6 @@
       {
         "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters\u2019 option to purchase additional shares, and closing of concurrent private placement",
         "url": "https://www.anthropic.com/news/news/ipo-close"
-      },
-      {
-        "title": "Anthropic prices initial public offering",
-        "url": "https://www.anthropic.com/news/news/anthropic-prices-initial-public-offering"
-      },
-      {
-        "title": "Anthropic launches roadshow for proposed initial public offering",
-        "url": "https://www.anthropic.com/news/news/roadshow-launch"
       }
     ]
   }
