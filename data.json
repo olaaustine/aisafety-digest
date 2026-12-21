@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "\"America Winning AI\" frames that might plausibly work",
-        "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work"
+        "title": "the residual stream is already clean (an exploration)",
+        "url": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration"
       },
       {
-        "title": "Fear and hate impair truth-seeking in AI discourse",
-        "url": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse"
+        "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+        "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous"
       },
       {
-        "title": "Twelve Days of Takeoff",
-        "url": "https://www.lesswrong.com/posts/PDACeHcsevoHB659Y/twelve-days-of-takeoff"
+        "title": "What drives the\u00a0increase of verbalized eval awareness\u00a0during RL of Olmo 3 32B?",
+        "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during"
       },
       {
-        "title": "The local loss landscape of TinyStories",
-        "url": "https://www.lesswrong.com/posts/WxuHp7mSdbXo3HbAZ/the-local-loss-landscape-of-tinystories-1"
+        "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+        "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not"
       },
       {
-        "title": "How Powerful Are Anthropic\u2019s Internal Models?",
-        "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
+        "title": "The learning theory-many body correspondence: Part 5",
+        "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5"
       },
       {
-        "title": "Don't Starve Yourself to Stop AI",
-        "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai"
+        "title": "Collaboration in AI Safety Research ought to be a solved problem.",
+        "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved"
       },
       {
-        "title": "A Legal-Economic Framework for AI Control",
-        "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control"
+        "title": "The logical operations involved in my descriptive epistemology",
+        "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive"
       },
       {
-        "title": "Save the world by hanging up posters!",
-        "url": "https://www.lesswrong.com/posts/FKy89dq2uuiAteNjP/save-the-world-by-hanging-up-posters"
+        "title": "Read history of software methodologies backwards",
+        "url": "https://www.lesswrong.com/posts/AnvmGuy4iK5TRSnvr/read-history-of-software-methodologies-backwards-1"
       },
       {
-        "title": "Introduction to Microclimate",
-        "url": "https://www.lesswrong.com/posts/kMyLMyLrKZCWPwcAf/introduction-to-microclimate"
+        "title": "Efficient Worldviews",
+        "url": "https://www.lesswrong.com/posts/knJRyMhb4CzkQgdGd/efficient-worldviews"
       },
       {
-        "title": "Trying to Avoid RSI and Misalignment",
-        "url": "https://www.lesswrong.com/posts/hRfBFBkCDAQb64pfH/trying-to-avoid-rsi-and-misalignment"
+        "title": "I don't understand why Palisade Research received $4.5M",
+        "url": "https://www.lesswrong.com/posts/PuZuKWsiRjyzfALMf/i-don-t-understand-why-palisade-research-received-usd4-5m"
       }
     ]
   },
@@ -49,6 +49,14 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+        "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
+      },
+      {
+        "title": "Towards Scalable Weight-Sparse Models",
+        "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+      },
       {
         "title": "Control evals are pretty cursed",
         "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
@@ -80,14 +88,6 @@
       {
         "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
         "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
-      },
-      {
-        "title": "Toward a science of RL dynamics",
-        "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
-      },
-      {
-        "title": "I don\u2019t expect superposition in transformer MLP neurons",
-        "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
       }
     ]
   },
