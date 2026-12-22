@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "the residual stream is already clean (an exploration)",
-        "url": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration"
+        "title": "Reminder to Live: A highly opinionated piece of advice, based on personal downfalls, on how to make a comeback from mediocrity",
+        "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based"
       },
       {
-        "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
-        "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous"
+        "title": "We don't know if compute verification works against people who're hiding",
+        "url": "https://www.lesswrong.com/posts/pegSBPkfdxcDcjRXS/we-don-t-know-if-compute-verification-works-against-people"
       },
       {
-        "title": "What drives the\u00a0increase of verbalized eval awareness\u00a0during RL of Olmo 3 32B?",
-        "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during"
+        "title": "\"Shut it all down\" is currently the best option for an international AI treaty",
+        "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an"
       },
       {
-        "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-        "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not"
+        "title": "Towards a Science of Model Organisms",
+        "url": "https://www.lesswrong.com/posts/moprDQjC4MHpLrrpP/towards-a-science-of-model-organisms"
       },
       {
-        "title": "The learning theory-many body correspondence: Part 5",
-        "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5"
+        "title": "Block-Sparse Featurizers Find Multidimensional Features in LLMs",
+        "url": "https://www.lesswrong.com/posts/MAmyupAuqesXzkKwu/block-sparse-featurizers-find-multidimensional-features-in"
       },
       {
-        "title": "Collaboration in AI Safety Research ought to be a solved problem.",
-        "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved"
+        "title": "Dear Newlywed AIs, Where Can I Send This Wedding Gift?",
+        "url": "https://www.lesswrong.com/posts/XgnwGqtxLtM3CotmH/dear-newlywed-ais-where-can-i-send-this-wedding-gift"
       },
       {
-        "title": "The logical operations involved in my descriptive epistemology",
-        "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive"
+        "title": "History as Laminarization",
+        "url": "https://www.lesswrong.com/posts/xWqCcDGGcrPbAn2Wc/history-as-laminarization"
       },
       {
-        "title": "Read history of software methodologies backwards",
-        "url": "https://www.lesswrong.com/posts/AnvmGuy4iK5TRSnvr/read-history-of-software-methodologies-backwards-1"
+        "title": "Write Wedding",
+        "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding"
       },
       {
-        "title": "Efficient Worldviews",
-        "url": "https://www.lesswrong.com/posts/knJRyMhb4CzkQgdGd/efficient-worldviews"
+        "title": "A pause can only buy us time",
+        "url": "https://www.lesswrong.com/posts/WxgfGePAhoFvYJjEb/a-pause-can-only-buy-us-time"
       },
       {
-        "title": "I don't understand why Palisade Research received $4.5M",
-        "url": "https://www.lesswrong.com/posts/PuZuKWsiRjyzfALMf/i-don-t-understand-why-palisade-research-received-usd4-5m"
+        "title": "The US Can Shape How Urgently China Acts on AI Risk",
+        "url": "https://www.lesswrong.com/posts/ojhiMMTNcvue9sJvA/the-us-can-shape-how-urgently-china-acts-on-ai-risk"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+        "url": "https://arxiv.org/abs/2612.29581"
+      },
+      {
+        "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+        "url": "https://arxiv.org/abs/2612.29645"
+      },
+      {
+        "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+        "url": "https://arxiv.org/abs/2612.29654"
+      },
+      {
+        "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+        "url": "https://arxiv.org/abs/2612.29685"
+      },
+      {
+        "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+        "url": "https://arxiv.org/abs/2612.29693"
+      },
+      {
+        "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+        "url": "https://arxiv.org/abs/2612.29697"
+      },
+      {
+        "title": "Encoding Move Recommendations using Hanabi Hints",
+        "url": "https://arxiv.org/abs/2612.29698"
+      },
+      {
+        "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+        "url": "https://arxiv.org/abs/2612.29743"
+      },
+      {
+        "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+        "url": "https://arxiv.org/abs/2612.29747"
+      },
+      {
+        "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+        "url": "https://arxiv.org/abs/2612.29759"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
@@ -115,12 +156,16 @@
         "url": "https://www.anthropic.com/news/news/announcements"
       },
       {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-        "url": "https://www.anthropic.com/news/news/risk-report-updates"
-      },
-      {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
         "url": "https://www.anthropic.com/news/news/joint-statement-cryptography"
+      },
+      {
+        "title": "Updating Claude\u2019s constitutionWe\u2019ve updated Claude\u2019s constitution, which describes the character and behavior we\u2019re aiming for in training Claude.",
+        "url": "https://www.anthropic.com/news/news/updating-claudes-constitution"
+      },
+      {
+        "title": "Piloting a speed limit on AI self-improvement",
+        "url": "https://www.anthropic.com/news/news/piloting-a-speed-limit"
       },
       {
         "title": "Expanding our safeguards on AI research",
@@ -143,12 +188,8 @@
         "url": "https://www.anthropic.com/news/news/policy-principles-embedded-evaluators"
       },
       {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "url": "https://www.anthropic.com/news/news/joint-statement-post-quantum-cryptography"
-      },
-      {
-        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters\u2019 option to purchase additional shares, and closing of concurrent private placement",
-        "url": "https://www.anthropic.com/news/news/ipo-close"
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "url": "https://www.anthropic.com/news/news/risk-report-updates"
       }
     ]
   }
