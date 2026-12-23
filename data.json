@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Reminder to Live: A highly opinionated piece of advice, based on personal downfalls, on how to make a comeback from mediocrity",
-        "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based"
+        "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+        "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
       },
       {
-        "title": "We don't know if compute verification works against people who're hiding",
-        "url": "https://www.lesswrong.com/posts/pegSBPkfdxcDcjRXS/we-don-t-know-if-compute-verification-works-against-people"
+        "title": "You can care about AI systems before knowing whether they're conscious",
+        "url": "https://www.lesswrong.com/posts/uismuuDD64ZhmcTLJ/you-can-care-about-ai-systems-before-knowing-whether-they-re"
       },
       {
-        "title": "\"Shut it all down\" is currently the best option for an international AI treaty",
-        "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an"
+        "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+        "url": "https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
       },
       {
-        "title": "Towards a Science of Model Organisms",
-        "url": "https://www.lesswrong.com/posts/moprDQjC4MHpLrrpP/towards-a-science-of-model-organisms"
+        "title": "Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks",
+        "url": "https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward"
       },
       {
-        "title": "Block-Sparse Featurizers Find Multidimensional Features in LLMs",
-        "url": "https://www.lesswrong.com/posts/MAmyupAuqesXzkKwu/block-sparse-featurizers-find-multidimensional-features-in"
+        "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+        "url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
       },
       {
-        "title": "Dear Newlywed AIs, Where Can I Send This Wedding Gift?",
-        "url": "https://www.lesswrong.com/posts/XgnwGqtxLtM3CotmH/dear-newlywed-ais-where-can-i-send-this-wedding-gift"
+        "title": "Gradient steering is necessary for deep alignment",
+        "url": "https://www.lesswrong.com/posts/wLwm8EQ9t9F576wdW/gradient-steering-is-necessary-for-deep-alignment"
       },
       {
-        "title": "History as Laminarization",
-        "url": "https://www.lesswrong.com/posts/xWqCcDGGcrPbAn2Wc/history-as-laminarization"
+        "title": "Introducing Decision Assistants",
+        "url": "https://www.lesswrong.com/posts/P9KEfWBATPKwwDxLN/introducing-decision-assistants"
       },
       {
-        "title": "Write Wedding",
-        "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding"
+        "title": "Which arguments about digital consciousness convince frontier LLMs?",
+        "url": "https://www.lesswrong.com/posts/jXrFWXqoQtNGgyWnr/which-arguments-about-digital-consciousness-convince"
       },
       {
-        "title": "A pause can only buy us time",
-        "url": "https://www.lesswrong.com/posts/WxgfGePAhoFvYJjEb/a-pause-can-only-buy-us-time"
+        "title": "Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacks",
+        "url": "https://www.lesswrong.com/posts/ogyLkJ2ba9yCaEFxh/emergent-nudge-conditional-misalignment-from-on-policy-1"
       },
       {
-        "title": "The US Can Shape How Urgently China Acts on AI Risk",
-        "url": "https://www.lesswrong.com/posts/ojhiMMTNcvue9sJvA/the-us-can-shape-how-urgently-china-acts-on-ai-risk"
+        "title": "Now Is The Golden Age Of Purpose",
+        "url": "https://www.lesswrong.com/posts/zryWamqgAFgTXxoCE/now-is-the-golden-age-of-purpose"
       }
     ]
   },
@@ -49,6 +49,14 @@
     "name": "Alignment Forum",
     "url": "https://www.alignmentforum.org",
     "articles": [
+      {
+        "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+        "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+      },
+      {
+        "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+        "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
+      },
       {
         "title": "Five Basic Questions About Reward Hacking on METR Tasks",
         "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
@@ -80,14 +88,6 @@
       {
         "title": "The Stop AI Now (SAIN) Plan",
         "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
-      },
-      {
-        "title": "My AGI safety research: 2026 review, \u201927 plans",
-        "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
-      },
-      {
-        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-        "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
       }
     ]
   },
@@ -106,44 +106,44 @@
     "url": "https://arxiv.org",
     "articles": [
       {
-        "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-        "url": "https://arxiv.org/abs/2612.29581"
+        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+        "url": "https://arxiv.org/abs/2612.31364"
       },
       {
-        "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-        "url": "https://arxiv.org/abs/2612.29645"
+        "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+        "url": "https://arxiv.org/abs/2612.31382"
       },
       {
-        "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-        "url": "https://arxiv.org/abs/2612.29654"
+        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+        "url": "https://arxiv.org/abs/2612.31455"
       },
       {
-        "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-        "url": "https://arxiv.org/abs/2612.29685"
+        "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+        "url": "https://arxiv.org/abs/2612.31466"
       },
       {
-        "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-        "url": "https://arxiv.org/abs/2612.29693"
+        "title": "Directed open-endedness: a framework for inhabitable stories",
+        "url": "https://arxiv.org/abs/2612.31511"
       },
       {
-        "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-        "url": "https://arxiv.org/abs/2612.29697"
+        "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+        "url": "https://arxiv.org/abs/2612.31537"
       },
       {
-        "title": "Encoding Move Recommendations using Hanabi Hints",
-        "url": "https://arxiv.org/abs/2612.29698"
+        "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+        "url": "https://arxiv.org/abs/2612.31555"
       },
       {
-        "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-        "url": "https://arxiv.org/abs/2612.29743"
+        "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+        "url": "https://arxiv.org/abs/2612.31562"
       },
       {
-        "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-        "url": "https://arxiv.org/abs/2612.29747"
+        "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+        "url": "https://arxiv.org/abs/2612.31608"
       },
       {
-        "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-        "url": "https://arxiv.org/abs/2612.29759"
+        "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+        "url": "https://arxiv.org/abs/2612.31618"
       }
     ]
   },
