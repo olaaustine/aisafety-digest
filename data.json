@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Is chronological information responsible for Pangram\u2019s low pre-2020 false positive rate?",
-        "url": "https://www.lesswrong.com/posts/gxb5Bg5Gyr4AFTnKp/is-chronological-information-responsible-for-pangram-s-low"
+        "title": "The spirit of winter 2022",
+        "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022"
       },
       {
-        "title": "What is going to happen by Christmas?",
-        "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas"
+        "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+        "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
       },
       {
-        "title": "Latent reasoning knows where it is, not how it got there: arithmetic on thought branches",
-        "url": "https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there"
+        "title": "You Don\u2019t Need Anthropics to Get Lazy Adam",
+        "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
       },
       {
-        "title": "Non-political AI safety donation recommendations",
-        "url": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations"
+        "title": "METR at Anthropic: The Control Report",
+        "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
       },
       {
-        "title": "My OpenAI Preparedness Challenge Submission",
-        "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission"
+        "title": "Intro to Modeling RSI, Part 1: Rising Effort, Falling Productivity",
+        "url": "https://www.lesswrong.com/posts/uArHfNkLidZPihM25/intro-to-modeling-rsi-part-1-rising-effort-falling"
       },
       {
-        "title": "A garbled list of projects I would like to fund (2026-12)",
-        "url": "https://www.lesswrong.com/posts/tMWN4raFnfzLgYXiY/a-garbled-list-of-projects-i-would-like-to-fund-2026-12"
+        "title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+        "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme"
       },
       {
-        "title": "Please be careful with the band-aids",
-        "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"
+        "title": "Socializing p(doom) and privatizing p(god)",
+        "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god"
       },
       {
-        "title": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
-        "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms"
+        "title": "Hosting My Own Comments",
+        "url": "https://www.lesswrong.com/posts/MPvPeqWFAaet93Hmr/hosting-my-own-comments"
       },
       {
-        "title": "SOA, order of observations, ultra-simplified",
-        "url": "https://www.lesswrong.com/posts/puTLXLqygH6FuqfRf/soa-order-of-observations-ultra-simplified"
+        "title": "Good Luck Proving a Frontier Model Has Seen an Eval",
+        "url": "https://www.lesswrong.com/posts/8qKC3JrkPXSN8cemz/good-luck-proving-a-frontier-model-has-seen-an-eval"
       },
       {
-        "title": "To what extent does AI research engineering feel like \"De re metallica\"?",
-        "url": "https://www.lesswrong.com/posts/9TeGynXXQtQkr2HiA/to-what-extent-does-ai-research-engineering-feel-like-de-re"
+        "title": "Hi, my first post here",
+        "url": "https://www.lesswrong.com/posts/Ls9Sbm2CaivwMPuZ2/hi-my-first-post-here"
       }
     ]
   },
@@ -104,7 +104,48 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": []
+    "articles": [
+      {
+        "title": "(Why) Are AI Models Dishonest?",
+        "url": "https://arxiv.org/abs/2612.37768"
+      },
+      {
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "url": "https://arxiv.org/abs/2612.37838"
+      },
+      {
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "url": "https://arxiv.org/abs/2612.37840"
+      },
+      {
+        "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+        "url": "https://arxiv.org/abs/2612.37875"
+      },
+      {
+        "title": "Rethinking Abstraction in AI",
+        "url": "https://arxiv.org/abs/2612.37879"
+      },
+      {
+        "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+        "url": "https://arxiv.org/abs/2612.37882"
+      },
+      {
+        "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+        "url": "https://arxiv.org/abs/2612.37899"
+      },
+      {
+        "title": "Reveal Policies in Diffusion Language Models",
+        "url": "https://arxiv.org/abs/2612.37904"
+      },
+      {
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "url": "https://arxiv.org/abs/2612.37911"
+      },
+      {
+        "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+        "url": "https://arxiv.org/abs/2612.37956"
+      }
+    ]
   },
   {
     "name": "Anthropic News",
