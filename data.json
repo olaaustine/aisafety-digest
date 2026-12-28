@@ -4,44 +4,44 @@
     "url": "https://www.lesswrong.com",
     "articles": [
       {
-        "title": "Religion is for making people predictable?",
-        "url": "https://www.lesswrong.com/posts/nFLkKqXhhLhBizrLB/religion-is-for-making-people-predictable"
+        "title": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
+        "url": "https://www.lesswrong.com/posts/5GziPfX7iNyipodsk/investigating-how-loras-make-an-llm-better-at-arithmetic-how"
       },
       {
-        "title": "The virtues in Claude\u2019s new Constitution",
-        "url": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution"
+        "title": "Expected utility maximisation for halfer copies",
+        "url": "https://www.lesswrong.com/posts/rD6re7EEqEoKqPf92/expected-utility-maximisation-for-halfer-copies"
       },
       {
-        "title": "A model denied knowing the answer, but its activations seem to disagree.",
-        "url": "https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem"
+        "title": "Has the death of ex vivo cell therapy been greatly exaggerated?",
+        "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
       },
       {
-        "title": "METR at Anthropic: The Misalignment Report",
-        "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
+        "title": "Ode to a Wedding",
+        "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
       },
       {
-        "title": "Surprise is all you need",
-        "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
+        "title": "What reward hacking looks like",
+        "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
       },
       {
-        "title": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
-        "url": "https://www.lesswrong.com/posts/Y3s2ytS8rX9Z6buvr/is-ai-prose-actually-worse-than-human-written-prose-in-pride"
+        "title": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
+        "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking"
       },
       {
-        "title": "O(my god)",
-        "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
+        "title": "One in a Trillion: we need a social contract for agents",
+        "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents"
       },
       {
-        "title": "I do not consent",
-        "url": "https://www.lesswrong.com/posts/XZ76quQSTtRznuQpn/i-do-not-consent"
+        "title": "Containment isn't a Moat",
+        "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat"
       },
       {
-        "title": "The Noble Savage Theory of Human Interaction",
-        "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
+        "title": "Mapping Somerville School Catchments",
+        "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
       },
       {
-        "title": "Transformer MLPs Are Not Black Boxes",
-        "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
+        "title": "The Irony of Interpretability",
+        "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability"
       }
     ]
   },
@@ -104,48 +104,7 @@
   {
     "name": "arXiv AI",
     "url": "https://arxiv.org",
-    "articles": [
-      {
-        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-        "url": "https://arxiv.org/abs/2612.39780"
-      },
-      {
-        "title": "Safe Automated Research",
-        "url": "https://arxiv.org/abs/2612.39815"
-      },
-      {
-        "title": "Design and Analysis of Nano Medical Foundation Models",
-        "url": "https://arxiv.org/abs/2612.39824"
-      },
-      {
-        "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-        "url": "https://arxiv.org/abs/2612.39826"
-      },
-      {
-        "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-        "url": "https://arxiv.org/abs/2612.39836"
-      },
-      {
-        "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-        "url": "https://arxiv.org/abs/2612.39837"
-      },
-      {
-        "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-        "url": "https://arxiv.org/abs/2612.39856"
-      },
-      {
-        "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-        "url": "https://arxiv.org/abs/2612.39857"
-      },
-      {
-        "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-        "url": "https://arxiv.org/abs/2612.39907"
-      },
-      {
-        "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-        "url": "https://arxiv.org/abs/2612.39937"
-      }
-    ]
+    "articles": []
   },
   {
     "name": "Anthropic News",
